@@ -46,7 +46,7 @@ def predict_change(image_a_path, image_b_path, output_path):
     with torch.no_grad():
         logits = model(image_a, image_b)
         prediction = torch.sigmoid(logits)
-        prediction = (prediction >= 0.5).float()
+        prediction = (prediction >= 0.3).float()
 
     # Convert prediction to image
     mask = prediction.squeeze().cpu().numpy()

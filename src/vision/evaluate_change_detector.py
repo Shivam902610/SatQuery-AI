@@ -58,7 +58,7 @@ with torch.no_grad():
 
         logits = model(image_a, image_b)
 
-        predictions = (torch.sigmoid(logits) >= 0.5)
+        predictions = (torch.sigmoid(logits) >= 0.3)
         actual = (masks >= 0.5)
 
         TP += (predictions & actual).sum().item()

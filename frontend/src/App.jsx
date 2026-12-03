@@ -1,117 +1,90 @@
 
 import { useState } from "react";
+import { Menu, X } from "lucide-react";
+import Sidebar from "./components/Sidebar";
+import Overview from "./pages/Overview";
+import ChangeDetection from "./pages/ChangeDetection";
+import BuildingDetection from "./pages/BuildingDetection";
+import BuildingChangeDetection from "./pages/BuildingChangeDetection";
+import History from "./pages/History";
+import ModelPerformance from "./pages/ModelPerformance";
+import Settings from "./pages/Settings";
 import "./App.css";
 
 function App() {
-  const [imageA, setImageA] = useState(null);
-  const [imageB, setImageB] = useState(null);
-  const [query, setQuery] = useState("");
+  const [activePage, setActivePage] = useState("Overview");
+  const [sidebarOpen, setSidebarOpen] = useState(false);
 
-  const handleUpload = (event, setter) => {
-    const file = event.target.files?.[0];
-    if (file) setter(URL.createObjectURL(file));
+  const navigate = (page) => {
+    setActivePage(page);
+    setSidebarOpen(false);
+  };
+
+  const renderPage = () => {
+    switch (activePage) {
+      case "Overview":
+        return <Overview onStartAnalysis={() => navigate("Change Detection")} />;
+
+      case "Change Detection":
+        return <ChangeDetection />;
+
+      case "Building Detection":
+        return <BuildingDetection />;
+
+      case "Building Change Detection":
+        return <BuildingChangeDetection />;
+
+      case "Analysis History":
+        return <History onStartAnalysis={() => navigate("Change Detection")} />;
+
+      case "Model Performance":
+        return <ModelPerformance />;
+
+      case "Settings":
+        return <Settings />;
+
+      case "Satellite Explorer":
+        return (
+          <div className="overview-page">
+            <div className="page-heading">
+              <p className="eyebrow">WORKSPACE / EXPLORER</p>
+              <h1>Satellite Explorer</h1>
+              <p>Map integration is not configured yet.</p>
+            </div>
+          </div>
+        );
+
+      default:
+        return <Overview onStartAnalysis={() => navigate("Change Detection")} />;
+    }
   };
 
   return (
-    <div className="app">
-      <nav className="navbar">
-        <div className="brand">
-          <span className="brand-icon">✦</span>
-          SATQUERY <span>AI</span>
-        </div>
-        <div className="nav-status">
-          <span className="status-dot"></span>
-          Prototype
-        </div>
-      </nav>
+    <div className="dashboard">
+      <button
+        className="mobile-menu"
+        onClick={() => setSidebarOpen(!sidebarOpen)}
+        aria-label="Toggle sidebar"
+      >
+        {sidebarOpen ? <X /> : <Menu />}
+      </button>
 
-      <main className="main">
-        <section className="hero">
-          <p className="eyebrow">MULTIMODAL REMOTE SENSING</p>
-          <h1>Understand Earth.<br /><span>Through conversation.</span></h1>
-          <p className="subtitle">
-            Upload satellite imagery, explore geographical changes,
-            and ask questions in natural language.
-          </p>
-        </section>
+      {sidebarOpen && (
+        <div
+          className="sidebar-backdrop"
+          onClick={() => setSidebarOpen(false)}
+        />
+      )}
 
-        <section className="workspace">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow">01 / IMAGE INPUT</p>
-              <h2>Satellite imagery</h2>
-            </div>
-            <span className="tag">Two-image analysis</span>
-          </div>
+      <div className={`dashboard-sidebar ${sidebarOpen ? "sidebar-open" : ""}`}>
+        <Sidebar activePage={activePage} setActivePage={navigate} />
+      </div>
 
-          <div className="upload-grid">
-            <label className="upload-card">
-              {imageA ? (
-                <img src={imageA} alt="First satellite image" />
-              ) : (
-                <div className="upload-placeholder">
-                  <span className="upload-icon">＋</span>
-                  <strong>First image</strong>
-                  <span>Upload earlier satellite image</span>
-                </div>
-              )}
-              <input
-                type="file"
-                accept="image/*"
-                onChange={(e) => handleUpload(e, setImageA)}
-              />
-            </label>
+      <main className="dashboard-main">
+        {renderPage()}
 
-            <label className="upload-card">
-              {imageB ? (
-                <img src={imageB} alt="Second satellite image" />
-              ) : (
-                <div className="upload-placeholder">
-                  <span className="upload-icon">＋</span>
-                  <strong>Second image</strong>
-                  <span>Upload later satellite image</span>
-                </div>
-              )}
-              <input
-                type="file"
-                accept="image/*"
-                onChange={(e) => handleUpload(e, setImageB)}
-              />
-            </label>
-          </div>
-
-          <div className="section-heading query-heading">
-            <div>
-              <p className="eyebrow">02 / NATURAL LANGUAGE</p>
-              <h2>Ask SatQuery</h2>
-            </div>
-          </div>
-
-          <textarea
-            className="query-input"
-            placeholder="Example: Compare these images. What geographical changes can you identify?"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-          />
-
-          <button
-            className="analyze-button"
-            disabled={!imageA || !imageB || !query.trim()}
-            onClick={() =>
-              alert("The AI analysis backend is under development.")
-            }
-          >
-            Analyze imagery <span>→</span>
-          </button>
-
-          <p className="disclaimer">
-            Prototype interface · AI analysis integration in progress
-          </p>
-        </section>
-
-        <footer>
-          <span>SATQUERY AI</span>
-          <span>Making satellite imagery understandable.</span>
+        <footer className="dashboard-footer">
+          SATQUERY AI <span>·</span> Earth observation through AI
         </footer>
       </main>
     </div>

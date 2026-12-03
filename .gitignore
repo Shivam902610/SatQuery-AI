@@ -21,3 +21,14 @@ models/*
 
 # IDE
 .vscode/
+
+# Generated evaluation and inference outputs
+evaluation/
+outputs/
+
+# Large satellite images
+*.tif
+*.tiff
+
+# Generated test images
+building_test.png

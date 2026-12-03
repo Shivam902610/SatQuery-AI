@@ -1,0 +1,1540 @@
+text,intent,language
+How much area has changed?,change_area,english
+Calculate the total area of change,change_area,english
+What percentage of land has been modified?,change_area,english
+Measure the area affected by construction,change_area,english
+Tell me the extent of land transformation,change_area,english
+कितने क्षेत्र में बदलाव हुआ है?,change_area,hindi
+कुल कितनी जमीन बदली है?,change_area,hindi
+बदले हुए क्षेत्र का प्रतिशत बताओ,change_area,hindi
+निर्माण से प्रभावित जमीन कितनी है?,change_area,hindi
+परिवर्तित भूमि का कुल क्षेत्रफल बताओ,change_area,hindi
+ਕਿੰਨੇ ਖੇਤਰ ਵਿੱਚ ਤਬਦੀਲੀ ਆਈ ਹੈ?,change_area,punjabi
+ਕੁੱਲ ਕਿੰਨੀ ਜ਼ਮੀਨ ਬਦਲੀ ਹੈ?,change_area,punjabi
+ਬਦਲੇ ਹੋਏ ਖੇਤਰ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਦੱਸੋ,change_area,punjabi
+ਨਿਰਮਾਣ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਜ਼ਮੀਨ ਕਿੰਨੀ ਹੈ?,change_area,punjabi
+ਬਦਲੀ ਹੋਈ ਜ਼ਮੀਨ ਦਾ ਕੁੱਲ ਖੇਤਰ ਦੱਸੋ,change_area,punjabi
+Where did the changes occur?,change_location,english
+Show me the locations of detected changes,change_location,english
+Which regions have been affected?,change_location,english
+Identify the areas where construction occurred,change_location,english
+Point out all modified locations,change_location,english
+बदलाव कहाँ हुआ है?,change_location,hindi
+किन क्षेत्रों में परिवर्तन हुआ है?,change_location,hindi
+बदले हुए स्थान दिखाओ,change_location,hindi
+निर्माण किन जगहों पर हुआ है?,change_location,hindi
+प्रभावित क्षेत्रों की पहचान करो,change_location,hindi
+ਤਬਦੀਲੀ ਕਿੱਥੇ ਹੋਈ ਹੈ?,change_location,punjabi
+ਕਿਹੜੇ ਖੇਤਰਾਂ ਵਿੱਚ ਬਦਲਾਅ ਆਇਆ ਹੈ?,change_location,punjabi
+ਬਦਲੇ ਹੋਏ ਸਥਾਨ ਦਿਖਾਓ,change_location,punjabi
+ਨਿਰਮਾਣ ਕਿਹੜੀਆਂ ਥਾਵਾਂ ਤੇ ਹੋਇਆ ਹੈ?,change_location,punjabi
+ਪ੍ਰਭਾਵਿਤ ਇਲਾਕਿਆਂ ਦੀ ਪਛਾਣ ਕਰੋ,change_location,punjabi
+How many changed regions are detected?,change_count,english
+Count the modified areas,change_count,english
+Give me the number of affected regions,change_count,english
+How many construction sites are visible?,change_count,english
+Count all detected change regions,change_count,english
+कितने बदले हुए क्षेत्र पाए गए हैं?,change_count,hindi
+बदले हुए इलाकों की संख्या बताओ,change_count,hindi
+कुल कितने क्षेत्र प्रभावित हुए हैं?,change_count,hindi
+निर्माण स्थलों की गिनती करो,change_count,hindi
+कितने बदलाव वाले स्थान दिखाई दे रहे हैं?,change_count,hindi
+ਕਿੰਨੇ ਬਦਲੇ ਹੋਏ ਖੇਤਰ ਮਿਲੇ ਹਨ?,change_count,punjabi
+ਬਦਲੇ ਹੋਏ ਇਲਾਕਿਆਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ,change_count,punjabi
+ਕੁੱਲ ਕਿੰਨੇ ਖੇਤਰ ਪ੍ਰਭਾਵਿਤ ਹੋਏ ਹਨ?,change_count,punjabi
+ਨਿਰਮਾਣ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ,change_count,punjabi
+ਕਿੰਨੀਆਂ ਤਬਦੀਲੀਆਂ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦਿਖਾਈ ਦੇ ਰਹੀਆਂ ਹਨ?,change_count,punjabi
+Compare the two satellite images,change_comparison,english
+What differences exist between these images?,change_comparison,english
+Compare the first image with the second image,change_comparison,english
+Show how the landscape changed over time,change_comparison,english
+What has changed between image A and image B?,change_comparison,english
+दोनों सैटेलाइट तस्वीरों की तुलना करो,change_comparison,hindi
+पहली और दूसरी तस्वीर में क्या अंतर है?,change_comparison,hindi
+समय के साथ हुए बदलावों की तुलना करो,change_comparison,hindi
+दोनों छवियों में क्या बदला है?,change_comparison,hindi
+पहले और बाद की तस्वीरों का अंतर बताओ,change_comparison,hindi
+ਦੋਵੇਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+ਪਹਿਲੀ ਅਤੇ ਦੂਜੀ ਤਸਵੀਰ ਵਿੱਚ ਕੀ ਫਰਕ ਹੈ?,change_comparison,punjabi
+ਸਮੇਂ ਦੇ ਨਾਲ ਹੋਈਆਂ ਤਬਦੀਲੀਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+ਦੋਵੇਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਕੀ ਬਦਲਿਆ ਹੈ?,change_comparison,punjabi
+ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਦੀਆਂ ਤਸਵੀਰਾਂ ਦਾ ਫਰਕ ਦੱਸੋ,change_comparison,punjabi
+Explain the detected changes,general_change,english
+Describe what happened in this area,general_change,english
+Give me a summary of the satellite analysis,general_change,english
+Provide an overview of the observed changes,general_change,english
+Explain the results of the image analysis,general_change,english
+पता चले बदलावों को समझाओ,general_change,hindi
+इस इलाके में क्या हुआ है?,general_change,hindi
+सैटेलाइट विश्लेषण का सारांश बताओ,general_change,hindi
+दिखाई देने वाले परिवर्तनों का वर्णन करो,general_change,hindi
+छवियों के विश्लेषण के परिणाम समझाओ,general_change,hindi
+पता ਲੱਗੀਆਂ ਤਬਦੀਲੀਆਂ ਸਮਝਾਓ,general_change,punjabi
+ਇਸ ਇਲਾਕੇ ਵਿੱਚ ਕੀ ਹੋਇਆ ਹੈ?,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਵਿਸ਼ਲੇਸ਼ਣ ਦਾ ਸਾਰ ਦੱਸੋ,general_change,punjabi
+ਦਿਖਾਈ ਦੇ ਰਹੀਆਂ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਦੱਸੋ,general_change,punjabi
+ਤਸਵੀਰਾਂ ਦੇ ਵਿਸ਼ਲੇਸ਼ਣ ਦੇ ਨਤੀਜੇ ਸਮਝਾਓ,general_change,punjabi
+How much of the total area was affected?,change_area,english
+Estimate the land area that changed between dates,change_area,english
+What is the percentage of changed pixels?,change_area,english
+Calculate the size of the newly developed area,change_area,english
+Report the total surface area of detected changes,change_area,english
+कुल क्षेत्रफल का कितना हिस्सा प्रभावित हुआ?,change_area,hindi
+दोनों तारीखों के बीच कितनी भूमि बदली?,change_area,hindi
+बदले हुए पिक्सल का प्रतिशत कितना है?,change_area,hindi
+नए विकसित क्षेत्र का आकार बताओ,change_area,hindi
+कुल परिवर्तन का क्षेत्रफल बताओ,change_area,hindi
+ਕੁੱਲ ਖੇਤਰ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਪ੍ਰਭਾਵਿਤ ਹੋਇਆ?,change_area,punjabi
+ਦੋ ਤਰੀਕਾਂ ਵਿਚਕਾਰ ਕਿੰਨੀ ਜ਼ਮੀਨ ਬਦਲੀ?,change_area,punjabi
+ਬਦਲੇ ਹੋਏ ਪਿਕਸਲਾਂ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਨਵੇਂ ਵਿਕਸਤ ਖੇਤਰ ਦਾ ਆਕਾਰ ਦੱਸੋ,change_area,punjabi
+ਕੁੱਲ ਤਬਦੀਲੀ ਦਾ ਖੇਤਰ ਦੱਸੋ,change_area,punjabi
+Locate the newly developed areas,change_location,english
+Show the exact positions of detected changes,change_location,english
+Where is the vegetation loss visible?,change_location,english
+Mark the regions with noticeable differences,change_location,english
+Which parts of the image show urban expansion?,change_location,english
+नए विकसित क्षेत्रों का स्थान बताओ,change_location,hindi
+बदलाव की सही जगहों को दिखाओ,change_location,hindi
+वनस्पति में कमी कहाँ दिखाई देती है?,change_location,hindi
+अंतर वाले क्षेत्रों को चिह्नित करो,change_location,hindi
+तस्वीर में शहरी विस्तार कहाँ हुआ है?,change_location,hindi
+ਨਵੇਂ ਵਿਕਸਤ ਖੇਤਰਾਂ ਦੀ ਥਾਂ ਦੱਸੋ,change_location,punjabi
+ਤਬਦੀਲੀ ਦੀਆਂ ਸਹੀ ਥਾਵਾਂ ਦਿਖਾਓ,change_location,punjabi
+ਬਨਸਪਤੀ ਦੀ ਕਮੀ ਕਿੱਥੇ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ?,change_location,punjabi
+ਫਰਕ ਵਾਲੇ ਖੇਤਰਾਂ ਨੂੰ ਨਿਸ਼ਾਨ ਲਗਾਓ,change_location,punjabi
+ਤਸਵੀਰ ਵਿੱਚ ਸ਼ਹਿਰੀ ਫੈਲਾਅ ਕਿੱਥੇ ਹੋਇਆ ਹੈ?,change_location,punjabi
+How many separate change regions can you identify?,change_count,english
+Count the areas showing urban expansion,change_count,english
+Give the total count of detected regions,change_count,english
+How many locations show vegetation loss?,change_count,english
+Count the distinct areas with visible changes,change_count,english
+कितने अलग-अलग बदलाव वाले क्षेत्र दिखाई देते हैं?,change_count,hindi
+शहरी विस्तार वाले क्षेत्रों की गिनती करो,change_count,hindi
+पहचाने गए क्षेत्रों की कुल संख्या बताओ,change_count,hindi
+कितनी जगहों पर वनस्पति कम हुई है?,change_count,hindi
+दिखाई देने वाले बदलाव वाले अलग-अलग क्षेत्रों को गिनो,change_count,hindi
+ਕਿੰਨੇ ਵੱਖਰੇ ਤਬਦੀਲੀ ਵਾਲੇ ਖੇਤਰ ਦਿਖਾਈ ਦਿੰਦੇ ਹਨ?,change_count,punjabi
+ਸ਼ਹਿਰੀ ਫੈਲਾਅ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ,change_count,punjabi
+ਪਛਾਣੇ ਗਏ ਖੇਤਰਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਦੱਸੋ,change_count,punjabi
+ਕਿੰਨੀਆਂ ਥਾਵਾਂ ਤੇ ਬਨਸਪਤੀ ਘਟੀ ਹੈ?,change_count,punjabi
+ਦਿਖਾਈ ਦੇ ਰਹੇ ਵੱਖਰੇ ਤਬਦੀਲੀ ਵਾਲੇ ਖੇਤਰ ਗਿਣੋ,change_count,punjabi
+Compare the land cover in both images,change_comparison,english
+What new features appeared in the second image?,change_comparison,english
+Show the differences between the two dates,change_comparison,english
+How has the built-up area changed?,change_comparison,english
+Compare the earlier and recent satellite views,change_comparison,english
+दोनों तस्वीरों में भूमि उपयोग की तुलना करो,change_comparison,hindi
+दूसरी तस्वीर में कौन सी नई चीजें दिखाई देती हैं?,change_comparison,hindi
+दोनों तारीखों के बीच के अंतर दिखाओ,change_comparison,hindi
+निर्मित क्षेत्र में क्या बदलाव आया है?,change_comparison,hindi
+पुरानी और नई सैटेलाइट तस्वीरों की तुलना करो,change_comparison,hindi
+ਦੋਵੇਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+ਦੂਜੀ ਤਸਵੀਰ ਵਿੱਚ ਕਿਹੜੀਆਂ ਨਵੀਆਂ ਚੀਜ਼ਾਂ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ?,change_comparison,punjabi
+ਦੋਵੇਂ ਤਰੀਕਾਂ ਵਿਚਕਾਰ ਫਰਕ ਦਿਖਾਓ,change_comparison,punjabi
+ਬਣੇ ਹੋਏ ਖੇਤਰ ਵਿੱਚ ਕੀ ਤਬਦੀਲੀ ਆਈ ਹੈ?,change_comparison,punjabi
+ਪੁਰਾਣੀਆਂ ਅਤੇ ਨਵੀਆਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+Give me a detailed overview of the detected changes,general_change,english
+What does the analysis tell us about this location?,general_change,english
+Summarize the major observations from these images,general_change,english
+Describe the overall transformation of this landscape,general_change,english
+Explain the satellite image results in simple words,general_change,english
+पता चले बदलावों का विस्तृत विवरण दो,general_change,hindi
+इस स्थान के बारे में विश्लेषण क्या बताता है?,general_change,hindi
+तस्वीरों से मिले मुख्य निष्कर्षों का सार बताओ,general_change,hindi
+इस इलाके में हुए कुल परिवर्तन का वर्णन करो,general_change,hindi
+सैटेलाइट विश्लेषण को आसान भाषा में समझाओ,general_change,hindi
+ਪਤਾ ਲੱਗੀਆਂ ਤਬਦੀਲੀਆਂ ਦਾ ਵਿਸਥਾਰ ਨਾਲ ਵੇਰਵਾ ਦਿਓ,general_change,punjabi
+ਇਸ ਥਾਂ ਬਾਰੇ ਵਿਸ਼ਲੇਸ਼ਣ ਕੀ ਦੱਸਦਾ ਹੈ?,general_change,punjabi
+ਤਸਵੀਰਾਂ ਤੋਂ ਮਿਲੇ ਮੁੱਖ ਨਤੀਜਿਆਂ ਦਾ ਸਾਰ ਦੱਸੋ,general_change,punjabi
+ਇਸ ਇਲਾਕੇ ਵਿੱਚ ਹੋਈ ਕੁੱਲ ਤਬਦੀਲੀ ਦਾ ਵੇਰਵਾ ਦਿਓ,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਵਿਸ਼ਲੇਸ਼ਣ ਨੂੰ ਸੌਖੀ ਭਾਸ਼ਾ ਵਿੱਚ ਸਮਝਾਓ,general_change,punjabi
+Estimate the proportion of the image that changed,change_area,english
+How large is the newly constructed area?,change_area,english
+Calculate the surface area affected by development,change_area,english
+What fraction of the land shows modifications?,change_area,english
+Give me the approximate area of detected changes,change_area,english
+तस्वीर का कितना हिस्सा बदल गया है?,change_area,hindi
+नए निर्माण वाले क्षेत्र का आकार कितना है?,change_area,hindi
+विकास से प्रभावित भूमि का क्षेत्रफल निकालो,change_area,hindi
+कितनी जमीन में बदलाव दिखाई देता है?,change_area,hindi
+बदलाव वाले क्षेत्र का अनुमानित आकार बताओ,change_area,hindi
+ਤਸਵੀਰ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਬਦਲ ਗਿਆ ਹੈ?,change_area,punjabi
+ਨਵੇਂ ਨਿਰਮਾਣ ਵਾਲੇ ਖੇਤਰ ਦਾ ਆਕਾਰ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਵਿਕਾਸ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਜ਼ਮੀਨ ਦਾ ਖੇਤਰ ਕੱਢੋ,change_area,punjabi
+ਕਿੰਨੀ ਜ਼ਮੀਨ ਵਿੱਚ ਤਬਦੀਲੀ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ?,change_area,punjabi
+ਤਬਦੀਲੀ ਵਾਲੇ ਖੇਤਰ ਦਾ ਅੰਦਾਜ਼ਨ ਆਕਾਰ ਦੱਸੋ,change_area,punjabi
+Find the locations of newly built structures,change_location,english
+Show where land use has changed,change_location,english
+Identify the areas with new roads,change_location,english
+Where are the visible modifications concentrated?,change_location,english
+Highlight the changed portions of the satellite image,change_location,english
+नई इमारतों की जगहों का पता लगाओ,change_location,hindi
+भूमि उपयोग में बदलाव कहाँ हुआ है?,change_location,hindi
+नई सड़कों वाले क्षेत्रों की पहचान करो,change_location,hindi
+बदलाव मुख्य रूप से कहाँ दिखाई देते हैं?,change_location,hindi
+सैटेलाइट तस्वीर में बदले हुए हिस्सों को दिखाओ,change_location,hindi
+ਨਵੀਆਂ ਇਮਾਰਤਾਂ ਦੀਆਂ ਥਾਵਾਂ ਲੱਭੋ,change_location,punjabi
+ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਵਿੱਚ ਤਬਦੀਲੀ ਕਿੱਥੇ ਹੋਈ ਹੈ?,change_location,punjabi
+ਨਵੀਆਂ ਸੜਕਾਂ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਪਛਾਣ ਕਰੋ,change_location,punjabi
+ਤਬਦੀਲੀਆਂ ਮੁੱਖ ਤੌਰ ਤੇ ਕਿੱਥੇ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ?,change_location,punjabi
+ਸੈਟੇਲਾਈਟ ਤਸਵੀਰ ਵਿੱਚ ਬਦਲੇ ਹੋਏ ਹਿੱਸੇ ਦਿਖਾਓ,change_location,punjabi
+Count the newly developed zones,change_count,english
+How many distinct locations show modifications?,change_count,english
+Provide a count of all changed patches,change_count,english
+Count the regions where buildings appeared,change_count,english
+How many separate areas experienced transformation?,change_count,english
+नए विकसित क्षेत्रों की संख्या गिनो,change_count,hindi
+कितने अलग-अलग स्थानों पर बदलाव हुआ है?,change_count,hindi
+बदले हुए पैच की कुल संख्या बताओ,change_count,hindi
+जहाँ इमारतें बनी हैं उन क्षेत्रों को गिनो,change_count,hindi
+कितने अलग-अलग क्षेत्रों में परिवर्तन हुआ है?,change_count,hindi
+ਨਵੇਂ ਵਿਕਸਤ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ,change_count,punjabi
+ਕਿੰਨੀਆਂ ਵੱਖਰੀਆਂ ਥਾਵਾਂ ਤੇ ਤਬਦੀਲੀ ਹੋਈ ਹੈ?,change_count,punjabi
+ਬਦਲੇ ਹੋਏ ਪੈਚਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਦੱਸੋ,change_count,punjabi
+ਜਿੱਥੇ ਇਮਾਰਤਾਂ ਬਣੀਆਂ ਹਨ ਉਹ ਖੇਤਰ ਗਿਣੋ,change_count,punjabi
+ਕਿੰਨੇ ਵੱਖਰੇ ਖੇਤਰਾਂ ਵਿੱਚ ਤਬਦੀਲੀ ਆਈ ਹੈ?,change_count,punjabi
+Compare the vegetation patterns across both dates,change_comparison,english
+What changed in the newer satellite image?,change_comparison,english
+Compare the built-up regions in the two images,change_comparison,english
+Show the differences in land cover between both images,change_comparison,english
+How does the recent image differ from the older one?,change_comparison,english
+दोनों तारीखों की वनस्पति की स्थिति की तुलना करो,change_comparison,hindi
+नई सैटेलाइट तस्वीर में क्या बदलाव आया है?,change_comparison,hindi
+दोनों तस्वीरों में निर्मित क्षेत्रों की तुलना करो,change_comparison,hindi
+दोनों छवियों में भूमि आवरण का अंतर दिखाओ,change_comparison,hindi
+नई तस्वीर पुरानी तस्वीर से कैसे अलग है?,change_comparison,hindi
+ਦੋਵੇਂ ਤਰੀਕਾਂ ਦੀ ਬਨਸਪਤੀ ਦੀ ਸਥਿਤੀ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+ਨਵੀਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰ ਵਿੱਚ ਕੀ ਤਬਦੀਲੀ ਆਈ ਹੈ?,change_comparison,punjabi
+ਦੋਵੇਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਬਣੇ ਹੋਏ ਖੇਤਰਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+ਦੋਵੇਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਜ਼ਮੀਨੀ ਢੱਕਣ ਦਾ ਫਰਕ ਦਿਖਾਓ,change_comparison,punjabi
+ਨਵੀਂ ਤਸਵੀਰ ਪੁਰਾਣੀ ਤਸਵੀਰ ਤੋਂ ਕਿਵੇਂ ਵੱਖਰੀ ਹੈ?,change_comparison,punjabi
+Describe the main findings from the satellite analysis,general_change,english
+What can you tell me about the changes in this location?,general_change,english
+Explain the overall results in plain language,general_change,english
+Summarize the major differences observed in the area,general_change,english
+Give a brief report about the image analysis,general_change,english
+सैटेलाइट विश्लेषण के मुख्य निष्कर्ष बताओ,general_change,hindi
+इस जगह में हुए बदलावों के बारे में बताओ,general_change,hindi
+पूरे परिणाम को सरल भाषा में समझाओ,general_change,hindi
+इस क्षेत्र में दिखाई देने वाले मुख्य अंतर बताओ,general_change,hindi
+तस्वीरों के विश्लेषण की संक्षिप्त रिपोर्ट दो,general_change,hindi
+ਸੈਟੇਲਾਈਟ ਵਿਸ਼ਲੇਸ਼ਣ ਦੇ ਮੁੱਖ ਨਤੀਜੇ ਦੱਸੋ,general_change,punjabi
+ਇਸ ਥਾਂ ਵਿੱਚ ਹੋਈਆਂ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਦੱਸੋ,general_change,punjabi
+ਸਾਰੇ ਨਤੀਜਿਆਂ ਨੂੰ ਸੌਖੀ ਭਾਸ਼ਾ ਵਿੱਚ ਸਮਝਾਓ,general_change,punjabi
+ਇਸ ਖੇਤਰ ਵਿੱਚ ਦਿਖਾਈ ਦੇ ਰਹੇ ਮੁੱਖ ਫਰਕ ਦੱਸੋ,general_change,punjabi
+ਤਸਵੀਰਾਂ ਦੇ ਵਿਸ਼ਲੇਸ਼ਣ ਦੀ ਛੋਟੀ ਰਿਪੋਰਟ ਦਿਓ,general_change,punjabi
+What is the total amount of land affected by changes?,change_area,english
+Measure how much surface area was transformed,change_area,english
+Calculate the percentage of newly developed land,change_area,english
+How much of the region experienced construction?,change_area,english
+Report the approximate extent of land modification,change_area,english
+परिवर्तन से प्रभावित भूमि का कुल क्षेत्र कितना है?,change_area,hindi
+कितने क्षेत्र में नई इमारतें बनी हैं?,change_area,hindi
+नई विकसित जमीन का प्रतिशत निकालो,change_area,hindi
+निर्माण से कितना इलाका प्रभावित हुआ है?,change_area,hindi
+भूमि में हुए बदलाव का अनुमानित क्षेत्र बताओ,change_area,hindi
+ਤਬਦੀਲੀ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਜ਼ਮੀਨ ਦਾ ਕੁੱਲ ਖੇਤਰ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਕਿੰਨੇ ਖੇਤਰ ਵਿੱਚ ਨਵੀਆਂ ਇਮਾਰਤਾਂ ਬਣੀਆਂ ਹਨ?,change_area,punjabi
+ਨਵੀਂ ਵਿਕਸਤ ਜ਼ਮੀਨ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਕੱਢੋ,change_area,punjabi
+ਨਿਰਮਾਣ ਨਾਲ ਕਿੰਨਾ ਇਲਾਕਾ ਪ੍ਰਭਾਵਿਤ ਹੋਇਆ ਹੈ?,change_area,punjabi
+ਜ਼ਮੀਨ ਵਿੱਚ ਹੋਈ ਤਬਦੀਲੀ ਦਾ ਅੰਦਾਜ਼ਨ ਖੇਤਰ ਦੱਸੋ,change_area,punjabi
+Show the areas where buildings have appeared,change_location,english
+Locate the regions with major land transformation,change_location,english
+Mark the places where roads have been added,change_location,english
+Where can I see the most significant changes?,change_location,english
+Find the locations of newly cleared land,change_location,english
+जहाँ नई इमारतें बनी हैं वे क्षेत्र दिखाओ,change_location,hindi
+बड़े भूमि परिवर्तन वाले क्षेत्रों का पता लगाओ,change_location,hindi
+जहाँ नई सड़कें बनी हैं उन जगहों को चिह्नित करो,change_location,hindi
+सबसे बड़े बदलाव कहाँ दिखाई देते हैं?,change_location,hindi
+नई साफ की गई जमीन के स्थान खोजो,change_location,hindi
+ਜਿੱਥੇ ਨਵੀਆਂ ਇਮਾਰਤਾਂ ਬਣੀਆਂ ਹਨ ਉਹ ਖੇਤਰ ਦਿਖਾਓ,change_location,punjabi
+ਜ਼ਮੀਨ ਵਿੱਚ ਵੱਡੀ ਤਬਦੀਲੀ ਵਾਲੇ ਖੇਤਰ ਲੱਭੋ,change_location,punjabi
+ਜਿੱਥੇ ਨਵੀਆਂ ਸੜਕਾਂ ਬਣੀਆਂ ਹਨ ਉਹ ਥਾਵਾਂ ਨਿਸ਼ਾਨ ਲਗਾਓ,change_location,punjabi
+ਸਭ ਤੋਂ ਵੱਡੀਆਂ ਤਬਦੀਲੀਆਂ ਕਿੱਥੇ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ?,change_location,punjabi
+ਨਵੀਂ ਸਾਫ਼ ਕੀਤੀ ਜ਼ਮੀਨ ਦੀਆਂ ਥਾਵਾਂ ਲੱਭੋ,change_location,punjabi
+Count the number of regions with new construction,change_count,english
+How many changed zones are present in total?,change_count,english
+Count the separate areas of land transformation,change_count,english
+How many road development locations are visible?,change_count,english
+Give the number of detected modification zones,change_count,english
+नए निर्माण वाले क्षेत्रों की संख्या बताओ,change_count,hindi
+कुल कितने बदलाव वाले क्षेत्र मौजूद हैं?,change_count,hindi
+भूमि परिवर्तन के अलग-अलग क्षेत्रों को गिनो,change_count,hindi
+सड़क विकास वाली कितनी जगहें दिखाई देती हैं?,change_count,hindi
+पहचाने गए परिवर्तन क्षेत्रों की संख्या बताओ,change_count,hindi
+ਨਵੇਂ ਨਿਰਮਾਣ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ,change_count,punjabi
+ਕੁੱਲ ਕਿੰਨੇ ਤਬਦੀਲੀ ਵਾਲੇ ਖੇਤਰ ਮੌਜੂਦ ਹਨ?,change_count,punjabi
+ਜ਼ਮੀਨ ਦੀ ਤਬਦੀਲੀ ਵਾਲੇ ਵੱਖਰੇ ਖੇਤਰ ਗਿਣੋ,change_count,punjabi
+ਸੜਕਾਂ ਦੇ ਵਿਕਾਸ ਵਾਲੀਆਂ ਕਿੰਨੀਆਂ ਥਾਵਾਂ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ?,change_count,punjabi
+ਪਛਾਣੇ ਗਏ ਤਬਦੀਲੀ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ,change_count,punjabi
+Compare the amount of vegetation in both images,change_comparison,english
+What new developments are visible in the latest image?,change_comparison,english
+Compare the road networks in the two satellite images,change_comparison,english
+Show how the land has changed from the first date to the second,change_comparison,english
+What differences can be observed in the two satellite views?,change_comparison,english
+दोनों तस्वीरों में वनस्पति की मात्रा की तुलना करो,change_comparison,hindi
+नई तस्वीर में कौन से नए विकास दिखाई देते हैं?,change_comparison,hindi
+दोनों सैटेलाइट तस्वीरों में सड़कों की तुलना करो,change_comparison,hindi
+पहली तारीख से दूसरी तारीख तक भूमि में बदलाव दिखाओ,change_comparison,hindi
+दोनों सैटेलाइट दृश्यों में क्या अंतर दिखाई देता है?,change_comparison,hindi
+ਦੋਵੇਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਬਨਸਪਤੀ ਦੀ ਮਾਤਰਾ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+ਨਵੀਂ ਤਸਵੀਰ ਵਿੱਚ ਕਿਹੜੇ ਨਵੇਂ ਵਿਕਾਸ ਦਿਖਾਈ ਦਿੰਦੇ ਹਨ?,change_comparison,punjabi
+ਦੋਵੇਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਵਿੱਚ ਸੜਕਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+ਪਹਿਲੀ ਤਰੀਕ ਤੋਂ ਦੂਜੀ ਤਰੀਕ ਤੱਕ ਜ਼ਮੀਨ ਵਿੱਚ ਤਬਦੀਲੀ ਦਿਖਾਓ,change_comparison,punjabi
+ਦੋਵੇਂ ਸੈਟੇਲਾਈਟ ਦ੍ਰਿਸ਼ਾਂ ਵਿੱਚ ਕੀ ਫਰਕ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ?,change_comparison,punjabi
+Tell me the important observations from this analysis,general_change,english
+Describe the changes detected in the selected region,general_change,english
+What are the key outcomes of comparing these images?,general_change,english
+Explain the overall pattern of changes in this location,general_change,english
+Prepare a simple summary of the satellite observations,general_change,english
+इस विश्लेषण के महत्वपूर्ण निष्कर्ष बताओ,general_change,hindi
+चुने हुए क्षेत्र में पाए गए बदलावों का वर्णन करो,general_change,hindi
+इन तस्वीरों की तुलना के मुख्य परिणाम क्या हैं?,general_change,hindi
+इस स्थान पर बदलावों के पूरे पैटर्न को समझाओ,general_change,hindi
+सैटेलाइट से मिले अवलोकनों का सरल सारांश तैयार करो,general_change,hindi
+ਇਸ ਵਿਸ਼ਲੇਸ਼ਣ ਦੇ ਮਹੱਤਵਪੂਰਨ ਨਤੀਜੇ ਦੱਸੋ,general_change,punjabi
+ਚੁਣੇ ਹੋਏ ਖੇਤਰ ਵਿੱਚ ਮਿਲੀਆਂ ਤਬਦੀਲੀਆਂ ਦਾ ਵੇਰਵਾ ਦਿਓ,general_change,punjabi
+ਇਨ੍ਹਾਂ ਤਸਵੀਰਾਂ ਦੀ ਤੁਲਨਾ ਦੇ ਮੁੱਖ ਨਤੀਜੇ ਕੀ ਹਨ?,general_change,punjabi
+ਇਸ ਥਾਂ ਤੇ ਤਬਦੀਲੀਆਂ ਦੇ ਪੂਰੇ ਰੁਝਾਨ ਨੂੰ ਸਮਝਾਓ,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਤੋਂ ਮਿਲੇ ਨਿਰੀਖਣਾਂ ਦਾ ਸੌਖਾ ਸਾਰ ਤਿਆਰ ਕਰੋ,general_change,punjabi
+How much land has been converted into urban areas?,change_area,english
+Calculate the area of newly added infrastructure,change_area,english
+What is the total area showing visible changes?,change_area,english
+Estimate the percentage of land affected by development,change_area,english
+Measure the extent of environmental changes,change_area,english
+शहरी क्षेत्र में कितनी भूमि बदल गई है?,change_area,hindi
+नए बुनियादी ढांचे का क्षेत्रफल निकालो,change_area,hindi
+कितने क्षेत्र में स्पष्ट बदलाव दिखाई देता है?,change_area,hindi
+विकास से प्रभावित भूमि का प्रतिशत बताओ,change_area,hindi
+पर्यावरण में हुए बदलावों का क्षेत्रफल मापो,change_area,hindi
+ਸ਼ਹਿਰੀ ਖੇਤਰ ਵਿੱਚ ਕਿੰਨੀ ਜ਼ਮੀਨ ਬਦਲ ਗਈ ਹੈ?,change_area,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਦਾ ਖੇਤਰ ਕੱਢੋ,change_area,punjabi
+ਕਿੰਨੇ ਖੇਤਰ ਵਿੱਚ ਸਪੱਸ਼ਟ ਤਬਦੀਲੀ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ?,change_area,punjabi
+ਵਿਕਾਸ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਜ਼ਮੀਨ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਦੱਸੋ,change_area,punjabi
+ਵਾਤਾਵਰਣ ਵਿੱਚ ਹੋਈਆਂ ਤਬਦੀਲੀਆਂ ਦਾ ਖੇਤਰ ਮਾਪੋ,change_area,punjabi
+Identify the locations of urban expansion,change_location,english
+Where has agricultural land been converted?,change_location,english
+Show the areas with newly added infrastructure,change_location,english
+Locate the regions with significant surface changes,change_location,english
+Mark the places where vegetation has disappeared,change_location,english
+शहरी विस्तार वाले स्थानों की पहचान करो,change_location,hindi
+कृषि भूमि का उपयोग कहाँ बदला है?,change_location,hindi
+नए बुनियादी ढांचे वाले क्षेत्र दिखाओ,change_location,hindi
+बड़े सतही बदलाव वाले क्षेत्रों का पता लगाओ,change_location,hindi
+जहाँ वनस्पति गायब हुई है उन जगहों को चिह्नित करो,change_location,hindi
+ਸ਼ਹਿਰੀ ਫੈਲਾਅ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦੀ ਪਛਾਣ ਕਰੋ,change_location,punjabi
+ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਕਿੱਥੇ ਬਦਲੀ ਹੈ?,change_location,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਵਾਲੇ ਖੇਤਰ ਦਿਖਾਓ,change_location,punjabi
+ਵੱਡੀਆਂ ਸਤਹੀ ਤਬਦੀਲੀਆਂ ਵਾਲੇ ਖੇਤਰ ਲੱਭੋ,change_location,punjabi
+ਜਿੱਥੇ ਬਨਸਪਤੀ ਗਾਇਬ ਹੋਈ ਹੈ ਉਹ ਥਾਵਾਂ ਨਿਸ਼ਾਨ ਲਗਾਓ,change_location,punjabi
+Count the regions showing urban growth,change_count,english
+How many areas have undergone land conversion?,change_count,english
+Count all locations with new infrastructure,change_count,english
+Give the number of regions with vegetation loss,change_count,english
+How many separate zones show surface changes?,change_count,english
+शहरी विकास वाले क्षेत्रों की गिनती करो,change_count,hindi
+कितने क्षेत्रों में भूमि का उपयोग बदला है?,change_count,hindi
+नए बुनियादी ढांचे वाले स्थानों की संख्या बताओ,change_count,hindi
+वनस्पति में कमी वाले क्षेत्रों की गिनती बताओ,change_count,hindi
+कितने अलग-अलग क्षेत्रों में सतही बदलाव हुआ है?,change_count,hindi
+ਸ਼ਹਿਰੀ ਵਿਕਾਸ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਬਦਲੀ ਹੈ?,change_count,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ,change_count,punjabi
+ਬਨਸਪਤੀ ਦੀ ਕਮੀ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ,change_count,punjabi
+ਕਿੰਨੇ ਵੱਖਰੇ ਖੇਤਰਾਂ ਵਿੱਚ ਸਤਹੀ ਤਬਦੀਲੀ ਹੋਈ ਹੈ?,change_count,punjabi
+Compare the urban growth between the two images,change_comparison,english
+How has agricultural land changed over time?,change_comparison,english
+Compare the infrastructure visible in both images,change_comparison,english
+Show the differences in vegetation between the dates,change_comparison,english
+Compare the land surface before and after development,change_comparison,english
+दोनों तस्वीरों में शहरी विकास की तुलना करो,change_comparison,hindi
+समय के साथ कृषि भूमि में क्या बदलाव आया?,change_comparison,hindi
+दोनों तस्वीरों में बुनियादी ढांचे की तुलना करो,change_comparison,hindi
+दोनों तारीखों के बीच वनस्पति का अंतर दिखाओ,change_comparison,hindi
+विकास से पहले और बाद की भूमि की तुलना करो,change_comparison,hindi
+ਦੋਵੇਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਸ਼ਹਿਰੀ ਵਿਕਾਸ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+ਸਮੇਂ ਦੇ ਨਾਲ ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਵਿੱਚ ਕੀ ਤਬਦੀਲੀ ਆਈ?,change_comparison,punjabi
+ਦੋਵੇਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+ਦੋ ਤਰੀਕਾਂ ਵਿਚਕਾਰ ਬਨਸਪਤੀ ਦਾ ਫਰਕ ਦਿਖਾਓ,change_comparison,punjabi
+ਵਿਕਾਸ ਤੋਂ ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਦੀ ਜ਼ਮੀਨ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+Summarize the environmental changes visible in the images,general_change,english
+Explain the major land transformation in this region,general_change,english
+What are the main changes identified by the model?,general_change,english
+Describe the overall development observed in this location,general_change,english
+Give me a clear explanation of the analysis results,general_change,english
+तस्वीरों में दिखाई देने वाले पर्यावरणीय बदलावों का सार बताओ,general_change,hindi
+इस क्षेत्र में भूमि के बड़े बदलावों को समझाओ,general_change,hindi
+मॉडल ने कौन से मुख्य बदलाव पहचाने हैं?,general_change,hindi
+इस स्थान पर हुए विकास का वर्णन करो,general_change,hindi
+विश्लेषण के परिणामों को स्पष्ट रूप से समझाओ,general_change,hindi
+ਤਸਵੀਰਾਂ ਵਿੱਚ ਦਿਖਾਈ ਦੇ ਰਹੀਆਂ ਵਾਤਾਵਰਣਕ ਤਬਦੀਲੀਆਂ ਦਾ ਸਾਰ ਦੱਸੋ,general_change,punjabi
+ਇਸ ਖੇਤਰ ਵਿੱਚ ਜ਼ਮੀਨ ਦੀਆਂ ਵੱਡੀਆਂ ਤਬਦੀਲੀਆਂ ਸਮਝਾਓ,general_change,punjabi
+ਮਾਡਲ ਨੇ ਕਿਹੜੀਆਂ ਮੁੱਖ ਤਬਦੀਲੀਆਂ ਦੀ ਪਛਾਣ ਕੀਤੀ ਹੈ?,general_change,punjabi
+ਇਸ ਥਾਂ ਤੇ ਹੋਏ ਵਿਕਾਸ ਦਾ ਵੇਰਵਾ ਦਿਓ,general_change,punjabi
+ਵਿਸ਼ਲੇਸ਼ਣ ਦੇ ਨਤੀਜਿਆਂ ਨੂੰ ਸਪੱਸ਼ਟ ਤਰੀਕੇ ਨਾਲ ਸਮਝਾਓ,general_change,punjabi
+How much of the land area shows new development?,change_area,english
+Calculate the total surface area affected by urbanization,change_area,english
+What is the estimated size of the changed portion?,change_area,english
+Determine the area where land cover has been modified,change_area,english
+How much ground has undergone visible transformation?,change_area,english
+नई शहरी विकास वाली जमीन का क्षेत्रफल कितना है?,change_area,hindi
+शहरीकरण से प्रभावित कुल क्षेत्रफल निकालो,change_area,hindi
+बदले हुए हिस्से का अनुमानित आकार कितना है?,change_area,hindi
+भूमि आवरण में बदलाव वाले क्षेत्र का माप बताओ,change_area,hindi
+कितनी जमीन में स्पष्ट परिवर्तन हुआ है?,change_area,hindi
+ਨਵੇਂ ਸ਼ਹਿਰੀ ਵਿਕਾਸ ਵਾਲੀ ਜ਼ਮੀਨ ਦਾ ਖੇਤਰ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਸ਼ਹਿਰੀਕਰਨ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਕੁੱਲ ਖੇਤਰ ਕੱਢੋ,change_area,punjabi
+ਬਦਲੇ ਹੋਏ ਹਿੱਸੇ ਦਾ ਅੰਦਾਜ਼ਨ ਆਕਾਰ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਜ਼ਮੀਨੀ ਢੱਕਣ ਵਿੱਚ ਤਬਦੀਲੀ ਵਾਲੇ ਖੇਤਰ ਦਾ ਮਾਪ ਦੱਸੋ,change_area,punjabi
+ਕਿੰਨੀ ਜ਼ਮੀਨ ਵਿੱਚ ਸਪੱਸ਼ਟ ਤਬਦੀਲੀ ਆਈ ਹੈ?,change_area,punjabi
+Find the places where new buildings have appeared,change_location,english
+Show the exact regions affected by deforestation,change_location,english
+Locate areas where water bodies have changed,change_location,english
+Identify the locations of newly expanded settlements,change_location,english
+Where are the major land cover changes concentrated?,change_location,english
+जहाँ नई इमारतें दिखाई दी हैं वे स्थान खोजो,change_location,hindi
+वनों की कटाई से प्रभावित क्षेत्रों को दिखाओ,change_location,hindi
+जल निकायों में बदलाव वाले स्थान खोजो,change_location,hindi
+नए विस्तारित बस्तियों वाले क्षेत्रों की पहचान करो,change_location,hindi
+भूमि आवरण में बड़े बदलाव कहाँ केंद्रित हैं?,change_location,hindi
+ਜਿੱਥੇ ਨਵੀਆਂ ਇਮਾਰਤਾਂ ਦਿਖਾਈ ਦਿੱਤੀਆਂ ਹਨ ਉਹ ਥਾਵਾਂ ਲੱਭੋ,change_location,punjabi
+ਜੰਗਲਾਂ ਦੀ ਕਟਾਈ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰ ਦਿਖਾਓ,change_location,punjabi
+ਜਲ ਸਰੋਤਾਂ ਵਿੱਚ ਤਬਦੀਲੀ ਵਾਲੀਆਂ ਥਾਵਾਂ ਲੱਭੋ,change_location,punjabi
+ਨਵੀਆਂ ਫੈਲੀਆਂ ਬਸਤੀਆਂ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਪਛਾਣ ਕਰੋ,change_location,punjabi
+ਜ਼ਮੀਨੀ ਢੱਕਣ ਵਿੱਚ ਵੱਡੀਆਂ ਤਬਦੀਲੀਆਂ ਕਿੱਥੇ ਕੇਂਦਰਿਤ ਹਨ?,change_location,punjabi
+Count the locations where new buildings are visible,change_count,english
+How many regions show signs of deforestation?,change_count,english
+Count the changed water body locations,change_count,english
+Give me the number of newly expanded settlements,change_count,english
+How many distinct land cover changes were detected?,change_count,english
+नई इमारतों वाले स्थानों की संख्या गिनो,change_count,hindi
+वनों की कटाई वाले कितने क्षेत्र हैं?,change_count,hindi
+बदले हुए जल निकायों की संख्या बताओ,change_count,hindi
+नई विस्तारित बस्तियों की गिनती करो,change_count,hindi
+भूमि आवरण में कितने अलग बदलाव पहचाने गए?,change_count,hindi
+ਨਵੀਆਂ ਇਮਾਰਤਾਂ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ,change_count,punjabi
+ਜੰਗਲਾਂ ਦੀ ਕਟਾਈ ਵਾਲੇ ਕਿੰਨੇ ਖੇਤਰ ਹਨ?,change_count,punjabi
+ਬਦਲੇ ਹੋਏ ਜਲ ਸਰੋਤਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ,change_count,punjabi
+ਨਵੀਆਂ ਫੈਲੀਆਂ ਬਸਤੀਆਂ ਦੀ ਗਿਣਤੀ ਕਰੋ,change_count,punjabi
+ਜ਼ਮੀਨੀ ਢੱਕਣ ਵਿੱਚ ਕਿੰਨੀਆਂ ਵੱਖਰੀਆਂ ਤਬਦੀਲੀਆਂ ਪਛਾਣੀਆਂ ਗਈਆਂ?,change_count,punjabi
+Compare the water bodies in the earlier and newer images,change_comparison,english
+How has the settlement pattern changed between both dates?,change_comparison,english
+Compare the forest cover in these satellite images,change_comparison,english
+Show the differences in roads and buildings between images,change_comparison,english
+What changed in the landscape from the first image to the second?,change_comparison,english
+पुरानी और नई तस्वीरों में जल निकायों की तुलना करो,change_comparison,hindi
+दोनों तारीखों के बीच बस्तियों के स्वरूप में क्या बदलाव आया?,change_comparison,hindi
+इन सैटेलाइट तस्वीरों में वन क्षेत्र की तुलना करो,change_comparison,hindi
+दोनों तस्वीरों में सड़कों और इमारतों का अंतर दिखाओ,change_comparison,hindi
+पहली तस्वीर से दूसरी तस्वीर तक परिदृश्य में क्या बदला?,change_comparison,hindi
+ਪੁਰਾਣੀ ਅਤੇ ਨਵੀਂ ਤਸਵੀਰ ਵਿੱਚ ਜਲ ਸਰੋਤਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+ਦੋਵੇਂ ਤਰੀਕਾਂ ਵਿਚਕਾਰ ਬਸਤੀਆਂ ਦੇ ਰੂਪ ਵਿੱਚ ਕੀ ਤਬਦੀਲੀ ਆਈ?,change_comparison,punjabi
+ਇਨ੍ਹਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਵਿੱਚ ਜੰਗਲਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ,change_comparison,punjabi
+ਦੋਵੇਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਸੜਕਾਂ ਅਤੇ ਇਮਾਰਤਾਂ ਦਾ ਫਰਕ ਦਿਖਾਓ,change_comparison,punjabi
+ਪਹਿਲੀ ਤਸਵੀਰ ਤੋਂ ਦੂਜੀ ਤਸਵੀਰ ਤੱਕ ਭੂ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਕੀ ਬਦਲਿਆ?,change_comparison,punjabi
+Explain the most noticeable changes in the satellite images,general_change,english
+Describe the development patterns observed in this region,general_change,english
+What does the comparison reveal about this landscape?,general_change,english
+Give an overall explanation of the detected land transformations,general_change,english
+सैटेलाइट तस्वीरों में सबसे स्पष्ट बदलावों को समझाओ,general_change,hindi
+इस क्षेत्र में दिखाई देने वाले विकास के पैटर्न बताओ,general_change,hindi
+तुलना से इस परिदृश्य के बारे में क्या पता चलता है?,general_change,hindi
+भूमि में पाए गए परिवर्तनों की पूरी जानकारी दो,general_change,hindi
+ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਸਪੱਸ਼ਟ ਤਬਦੀਲੀਆਂ ਸਮਝਾਓ,general_change,punjabi
+ਇਸ ਖੇਤਰ ਵਿੱਚ ਦਿਖਾਈ ਦੇ ਰਹੇ ਵਿਕਾਸ ਦੇ ਰੁਝਾਨ ਦੱਸੋ,general_change,punjabi
+ਤੁਲਨਾ ਤੋਂ ਇਸ ਭੂ ਦ੍ਰਿਸ਼ ਬਾਰੇ ਕੀ ਪਤਾ ਲੱਗਦਾ ਹੈ?,general_change,punjabi
+ਜ਼ਮੀਨ ਵਿੱਚ ਮਿਲੀਆਂ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਪੂਰੀ ਜਾਣਕਾਰੀ ਦਿਓ,general_change,punjabi
+How much land area changed between the two satellite images?,change_area,english
+Calculate the total area affected by construction.,change_area,english
+What is the approximate size of the changed region?,change_area,english
+Measure the area where buildings have appeared.,change_area,english
+How many square meters of land were modified?,change_area,english
+Show the total area of vegetation loss.,change_area,english
+Estimate the area covered by new roads.,change_area,english
+What percentage of the image shows land change?,change_area,english
+Determine the area affected by deforestation.,change_area,english
+How large is the region with visible changes?,change_area,english
+Find the total area of newly developed land.,change_area,english
+Measure the area of water that has disappeared.,change_area,english
+Give me the changed land area in square units.,change_area,english
+Calculate how much surface area has changed.,change_area,english
+दोनों सैटेलाइट तस्वीरों में कितने क्षेत्र में बदलाव हुआ है?,change_area,hindi
+निर्माण से प्रभावित कुल क्षेत्रफल बताइए।,change_area,hindi
+नई इमारतों से ढके क्षेत्र को मापिए।,change_area,hindi
+कितने वर्ग मीटर जमीन में बदलाव आया है?,change_area,hindi
+वनस्पति के नष्ट हुए क्षेत्रफल की गणना करें।,change_area,hindi
+नई सड़कों से प्रभावित क्षेत्र कितना है?,change_area,hindi
+तस्वीर में कितने प्रतिशत क्षेत्र में बदलाव दिख रहा है?,change_area,hindi
+वनों की कटाई से प्रभावित क्षेत्र बताइए।,change_area,hindi
+बदलाव वाले पूरे हिस्से का क्षेत्रफल निकालिए।,change_area,hindi
+नई विकसित जमीन का कुल क्षेत्र कितना है?,change_area,hindi
+सूख चुके जल क्षेत्र का आकार कितना है?,change_area,hindi
+बदली हुई जमीन का क्षेत्रफल बताएं।,change_area,hindi
+सतह के कितने हिस्से में परिवर्तन हुआ है?,change_area,hindi
+ਦੋਵਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਵਿੱਚ ਕਿੰਨੇ ਖੇਤਰ ਵਿੱਚ ਬਦਲਾਅ ਆਇਆ ਹੈ?,change_area,punjabi
+ਨਿਰਮਾਣ ਕਾਰਨ ਪ੍ਰਭਾਵਿਤ ਕੁੱਲ ਖੇਤਰਫਲ ਦੱਸੋ।,change_area,punjabi
+ਨਵੀਆਂ ਇਮਾਰਤਾਂ ਵਾਲੇ ਖੇਤਰ ਨੂੰ ਮਾਪੋ।,change_area,punjabi
+ਕਿੰਨੇ ਵਰਗ ਮੀਟਰ ਜ਼ਮੀਨ ਵਿੱਚ ਤਬਦੀਲੀ ਆਈ ਹੈ?,change_area,punjabi
+ਬਨਸਪਤੀ ਦੇ ਨੁਕਸਾਨ ਵਾਲੇ ਖੇਤਰ ਦੀ ਗਣਨਾ ਕਰੋ।,change_area,punjabi
+ਨਵੀਆਂ ਸੜਕਾਂ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਤਸਵੀਰ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਖੇਤਰ ਵਿੱਚ ਬਦਲਾਅ ਹੈ?,change_area,punjabi
+ਜੰਗਲਾਂ ਦੀ ਕਟਾਈ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰ ਦੱਸੋ।,change_area,punjabi
+ਬਦਲੇ ਹੋਏ ਪੂਰੇ ਹਿੱਸੇ ਦਾ ਖੇਤਰਫਲ ਕੱਢੋ।,change_area,punjabi
+ਨਵੀਂ ਤਰ੍ਹਾਂ ਵਿਕਸਿਤ ਜ਼ਮੀਨ ਦਾ ਕੁੱਲ ਖੇਤਰ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਗਾਇਬ ਹੋਏ ਪਾਣੀ ਵਾਲੇ ਖੇਤਰ ਦਾ ਆਕਾਰ ਦੱਸੋ।,change_area,punjabi
+ਬਦਲੀ ਹੋਈ ਜ਼ਮੀਨ ਦਾ ਖੇਤਰਫਲ ਦੱਸੋ।,change_area,punjabi
+ਸਤ੍ਹਾ ਦੇ ਕਿੰਨੇ ਹਿੱਸੇ ਵਿੱਚ ਤਬਦੀਲੀ ਆਈ ਹੈ?,change_area,punjabi
+Where exactly did the changes occur in the satellite images?,change_location,english
+Mark the locations where new buildings appeared.,change_location,english
+Show me the positions of all detected changes.,change_location,english
+Which part of the image contains the new roads?,change_location,english
+Identify the areas where vegetation disappeared.,change_location,english
+Point out the locations of water body changes.,change_location,english
+Where can I see the land development?,change_location,english
+Highlight the regions affected by construction.,change_location,english
+Show the changed locations on the map.,change_location,english
+Which sections experienced noticeable changes?,change_location,english
+Locate the areas where trees were removed.,change_location,english
+Tell me where the new structures are visible.,change_location,english
+Find the position of each changed region.,change_location,english
+Show me the affected zones in the image.,change_location,english
+तस्वीरों में बदलाव किस जगह हुआ है?,change_location,hindi
+नई इमारतें कहाँ दिखाई दे रही हैं?,change_location,hindi
+बदलाव वाले सभी स्थानों को दिखाइए।,change_location,hindi
+चित्र के किस हिस्से में नई सड़कें हैं?,change_location,hindi
+वनस्पति किन जगहों से गायब हुई है?,change_location,hindi
+जल निकायों में बदलाव वाले स्थान बताइए।,change_location,hindi
+नई जमीन का विकास कहाँ दिखाई देता है?,change_location,hindi
+निर्माण से प्रभावित क्षेत्रों को चिह्नित करें।,change_location,hindi
+नक्शे पर बदले हुए स्थान दिखाएं।,change_location,hindi
+किन हिस्सों में स्पष्ट बदलाव हुआ है?,change_location,hindi
+पेड़ हटाए जाने वाले स्थान खोजिए।,change_location,hindi
+नई संरचनाएं तस्वीर में कहाँ नजर आ रही हैं?,change_location,hindi
+हर बदले हुए क्षेत्र की स्थिति बताइए।,change_location,hindi
+चित्र में प्रभावित हिस्सों को दिखाइए।,change_location,hindi
+ਤਸਵੀਰਾਂ ਵਿੱਚ ਬਦਲਾਅ ਕਿੱਥੇ ਹੋਇਆ ਹੈ?,change_location,punjabi
+ਨਵੀਆਂ ਇਮਾਰਤਾਂ ਕਿੱਥੇ ਦਿਖਾਈ ਦੇ ਰਹੀਆਂ ਹਨ?,change_location,punjabi
+ਬਦਲਾਅ ਵਾਲੀਆਂ ਸਾਰੀਆਂ ਥਾਵਾਂ ਦਿਖਾਓ।,change_location,punjabi
+ਤਸਵੀਰ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਵਿੱਚ ਨਵੀਆਂ ਸੜਕਾਂ ਹਨ?,change_location,punjabi
+ਬਨਸਪਤੀ ਕਿਹੜੀਆਂ ਥਾਵਾਂ ਤੋਂ ਗਾਇਬ ਹੋਈ ਹੈ?,change_location,punjabi
+ਜਲ ਸਰੋਤਾਂ ਵਿੱਚ ਬਦਲਾਅ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦੱਸੋ।,change_location,punjabi
+ਜ਼ਮੀਨ ਦਾ ਨਵਾਂ ਵਿਕਾਸ ਕਿੱਥੇ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ?,change_location,punjabi
+ਨਿਰਮਾਣ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰਾਂ ਨੂੰ ਨਿਸ਼ਾਨ ਲਗਾਓ।,change_location,punjabi
+ਨਕਸ਼ੇ ਉੱਤੇ ਬਦਲੀਆਂ ਹੋਈਆਂ ਥਾਵਾਂ ਦਿਖਾਓ।,change_location,punjabi
+ਕਿਹੜੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਸਪੱਸ਼ਟ ਬਦਲਾਅ ਹੋਇਆ ਹੈ?,change_location,punjabi
+ਰੁੱਖ ਕੱਟੇ ਜਾਣ ਵਾਲੀਆਂ ਥਾਵਾਂ ਲੱਭੋ।,change_location,punjabi
+ਨਵੀਆਂ ਬਣਤਰਾਂ ਤਸਵੀਰ ਵਿੱਚ ਕਿੱਥੇ ਦਿਖ ਰਹੀਆਂ ਹਨ?,change_location,punjabi
+ਹਰ ਬਦਲੇ ਹੋਏ ਖੇਤਰ ਦੀ ਸਥਿਤੀ ਦੱਸੋ।,change_location,punjabi
+ਤਸਵੀਰ ਵਿੱਚ ਪ੍ਰਭਾਵਿਤ ਹਿੱਸੇ ਦਿਖਾਓ।,change_location,punjabi
+How many separate regions have changed?,change_count,english
+Count the newly constructed buildings.,change_count,english
+Give me the number of detected change areas.,change_count,english
+How many new roads can be identified?,change_count,english
+Count all regions where vegetation was removed.,change_count,english
+What is the number of affected zones?,change_count,english
+How many buildings appeared in the newer image?,change_count,english
+Count the areas where water bodies changed.,change_count,english
+How many distinct patches show changes?,change_count,english
+Tell me the number of newly developed sites.,change_count,english
+Count the locations with visible land changes.,change_count,english
+How many separate construction sites are visible?,change_count,english
+Find the total number of changed regions.,change_count,english
+Count the areas affected by deforestation.,change_count,english
+कुल कितने अलग-अलग क्षेत्रों में बदलाव हुआ है?,change_count,hindi
+नई बनी इमारतों की संख्या गिनिए।,change_count,hindi
+बदलाव वाले क्षेत्रों की कुल संख्या बताइए।,change_count,hindi
+कितनी नई सड़कें दिखाई दे रही हैं?,change_count,hindi
+वनस्पति हटाए गए क्षेत्रों की गिनती करें।,change_count,hindi
+प्रभावित क्षेत्रों की संख्या कितनी है?,change_count,hindi
+नई तस्वीर में कितनी इमारतें दिखाई दी हैं?,change_count,hindi
+जल निकायों में बदलाव वाले क्षेत्रों को गिनिए।,change_count,hindi
+कितने अलग-अलग हिस्सों में बदलाव दिख रहा है?,change_count,hindi
+नए विकसित स्थानों की संख्या बताइए।,change_count,hindi
+जमीन में बदलाव वाले स्थान कितने हैं?,change_count,hindi
+कितने अलग निर्माण स्थल दिखाई दे रहे हैं?,change_count,hindi
+बदले हुए क्षेत्रों की कुल गिनती बताएं।,change_count,hindi
+वनों की कटाई से प्रभावित जगहें कितनी हैं?,change_count,hindi
+ਕੁੱਲ ਕਿੰਨੇ ਵੱਖਰੇ ਖੇਤਰਾਂ ਵਿੱਚ ਬਦਲਾਅ ਆਇਆ ਹੈ?,change_count,punjabi
+ਨਵੀਆਂ ਬਣੀਆਂ ਇਮਾਰਤਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ।,change_count,punjabi
+ਬਦਲਾਅ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਕਿੰਨੀਆਂ ਨਵੀਆਂ ਸੜਕਾਂ ਦਿਖਾਈ ਦੇ ਰਹੀਆਂ ਹਨ?,change_count,punjabi
+ਬਨਸਪਤੀ ਹਟਾਏ ਗਏ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ।,change_count,punjabi
+ਪ੍ਰਭਾਵਿਤ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?,change_count,punjabi
+ਨਵੀਂ ਤਸਵੀਰ ਵਿੱਚ ਕਿੰਨੀਆਂ ਇਮਾਰਤਾਂ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ?,change_count,punjabi
+ਜਲ ਸਰੋਤਾਂ ਵਿੱਚ ਬਦਲਾਅ ਵਾਲੇ ਖੇਤਰ ਗਿਣੋ।,change_count,punjabi
+ਕਿੰਨੇ ਵੱਖਰੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਬਦਲਾਅ ਦਿਖ ਰਿਹਾ ਹੈ?,change_count,punjabi
+ਨਵੇਂ ਵਿਕਸਿਤ ਸਥਾਨਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਜ਼ਮੀਨ ਵਿੱਚ ਬਦਲਾਅ ਵਾਲੀਆਂ ਥਾਵਾਂ ਕਿੰਨੀਆਂ ਹਨ?,change_count,punjabi
+ਕਿੰਨੇ ਵੱਖਰੇ ਨਿਰਮਾਣ ਸਥਾਨ ਦਿਖ ਰਹੇ ਹਨ?,change_count,punjabi
+ਬਦਲੇ ਹੋਏ ਖੇਤਰਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਜੰਗਲਾਂ ਦੀ ਕਟਾਈ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਥਾਵਾਂ ਕਿੰਨੀਆਂ ਹਨ?,change_count,punjabi
+Compare the two images and explain the major differences.,change_comparison,english
+What changed between the earlier and later satellite images?,change_comparison,english
+Compare the amount of vegetation in both images.,change_comparison,english
+Are there more buildings in the second image?,change_comparison,english
+Show the differences between the two observation dates.,change_comparison,english
+Compare road development across both images.,change_comparison,english
+Has the water body become smaller or larger?,change_comparison,english
+Describe how the land use has changed over time.,change_comparison,english
+Which image contains more developed land?,change_comparison,english
+Compare the forest cover in the two images.,change_comparison,english
+Identify what has been added or removed between the images.,change_comparison,english
+How has the settlement pattern changed?,change_comparison,english
+Compare the construction activity in both satellite images.,change_comparison,english
+Explain the main differences visible across the two dates.,change_comparison,english
+पहली और दूसरी तस्वीर की तुलना करके मुख्य बदलाव बताइए।,change_comparison,hindi
+दोनों तस्वीरों में वनस्पति की मात्रा की तुलना करें।,change_comparison,hindi
+क्या दूसरी तस्वीर में इमारतें अधिक हैं?,change_comparison,hindi
+दोनों तारीखों की तस्वीरों के बीच अंतर दिखाइए।,change_comparison,hindi
+दोनों तस्वीरों में सड़क विकास की तुलना करें।,change_comparison,hindi
+क्या जल निकाय का आकार छोटा हुआ है या बड़ा?,change_comparison,hindi
+समय के साथ भूमि उपयोग में आए बदलाव बताइए।,change_comparison,hindi
+किस तस्वीर में विकसित जमीन अधिक है?,change_comparison,hindi
+दोनों तस्वीरों में वन क्षेत्र की तुलना करें।,change_comparison,hindi
+बताइए कि दोनों तस्वीरों के बीच क्या जोड़ा या हटाया गया है।,change_comparison,hindi
+बस्ती के फैलाव में क्या बदलाव आया है?,change_comparison,hindi
+दोनों सैटेलाइट तस्वीरों में निर्माण गतिविधि की तुलना करें।,change_comparison,hindi
+दोनों समय की तस्वीरों में मुख्य अंतर समझाइए।,change_comparison,hindi
+पहले और बाद की तस्वीरों में क्या फर्क है?,change_comparison,hindi
+ਪਹਿਲੀ ਅਤੇ ਦੂਜੀ ਤਸਵੀਰ ਦੀ ਤੁਲਨਾ ਕਰਕੇ ਮੁੱਖ ਬਦਲਾਅ ਦੱਸੋ।,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਬਨਸਪਤੀ ਦੀ ਮਾਤਰਾ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕੀ ਦੂਜੀ ਤਸਵੀਰ ਵਿੱਚ ਇਮਾਰਤਾਂ ਜ਼ਿਆਦਾ ਹਨ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਾਰੀਖਾਂ ਦੀਆਂ ਤਸਵੀਰਾਂ ਵਿਚਕਾਰ ਫਰਕ ਦਿਖਾਓ।,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਸੜਕਾਂ ਦੇ ਵਿਕਾਸ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕੀ ਜਲ ਸਰੋਤ ਦਾ ਆਕਾਰ ਛੋਟਾ ਹੋਇਆ ਹੈ ਜਾਂ ਵੱਡਾ?,change_comparison,punjabi
+ਸਮੇਂ ਦੇ ਨਾਲ ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਵਿੱਚ ਆਏ ਬਦਲਾਅ ਦੱਸੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਵਿਕਸਿਤ ਜ਼ਮੀਨ ਜ਼ਿਆਦਾ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਜੰਗਲਾਂ ਦੇ ਖੇਤਰ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਦੱਸੋ ਕਿ ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿਚਕਾਰ ਕੀ ਜੋੜਿਆ ਜਾਂ ਹਟਾਇਆ ਗਿਆ ਹੈ।,change_comparison,punjabi
+ਆਬਾਦੀ ਦੇ ਫੈਲਾਅ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਵਿੱਚ ਨਿਰਮਾਣ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਦੋ ਵੱਖਰੇ ਸਮਿਆਂ ਦੀਆਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਮੁੱਖ ਫਰਕ ਸਮਝਾਓ।,change_comparison,punjabi
+ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਦੀਆਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਕੀ ਅੰਤਰ ਹੈ?,change_comparison,punjabi
+Analyze these satellite images for any visible changes.,general_change,english
+Tell me what you observe in these two images.,general_change,english
+Summarize the changes detected in the images.,general_change,english
+Examine both images and describe the results.,general_change,english
+Give me an overview of the changes in this area.,general_change,english
+Analyze the land changes shown in the satellite data.,general_change,english
+Describe the main observations from this image pair.,general_change,english
+What can you tell me about these satellite images?,general_change,english
+Provide a brief report on the detected changes.,general_change,english
+Inspect the images and summarize what happened.,general_change,english
+Give a general analysis of this location over time.,general_change,english
+Explain the visible changes in simple language.,general_change,english
+Review both satellite images and share your findings.,general_change,english
+Summarize the overall change detection results.,general_change,english
+इन सैटेलाइट तस्वीरों में दिखाई देने वाले बदलावों का विश्लेषण करें।,general_change,hindi
+इन दोनों तस्वीरों में आपको क्या दिखाई देता है?,general_change,hindi
+तस्वीरों में मिले बदलावों का सारांश दीजिए।,general_change,hindi
+दोनों चित्रों की जांच करके परिणाम बताइए।,general_change,hindi
+इस क्षेत्र में हुए बदलावों का संक्षिप्त विवरण दें।,general_change,hindi
+सैटेलाइट डेटा में दिख रहे भूमि परिवर्तनों का विश्लेषण करें।,general_change,hindi
+इन दोनों तस्वीरों से मुख्य जानकारी बताइए।,general_change,hindi
+इन सैटेलाइट तस्वीरों के बारे में आप क्या बता सकते हैं?,general_change,hindi
+पता लगाए गए बदलावों की एक छोटी रिपोर्ट दें।,general_change,hindi
+तस्वीरों को देखकर बताइए कि क्या बदलाव हुआ है।,general_change,hindi
+समय के साथ इस स्थान का सामान्य विश्लेषण करें।,general_change,hindi
+दिखाई देने वाले बदलावों को आसान भाषा में समझाइए।,general_change,hindi
+दोनों सैटेलाइट तस्वीरों की समीक्षा करके निष्कर्ष बताएं।,general_change,hindi
+बदलाव का पूरा परिणाम संक्षेप में बताइए।,general_change,hindi
+ਇਨ੍ਹਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਵਿੱਚ ਦਿਖ ਰਹੇ ਬਦਲਾਅ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ।,general_change,punjabi
+ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਤੁਹਾਨੂੰ ਕੀ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ?,general_change,punjabi
+ਤਸਵੀਰਾਂ ਵਿੱਚ ਮਿਲੇ ਬਦਲਾਅ ਦਾ ਸਾਰ ਦੱਸੋ।,general_change,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਨਤੀਜੇ ਦੱਸੋ।,general_change,punjabi
+ਇਸ ਖੇਤਰ ਵਿੱਚ ਹੋਏ ਬਦਲਾਅ ਦਾ ਸੰਖੇਪ ਵੇਰਵਾ ਦਿਓ।,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਡਾਟਾ ਵਿੱਚ ਦਿਖ ਰਹੀਆਂ ਜ਼ਮੀਨੀ ਤਬਦੀਲੀਆਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ।,general_change,punjabi
+ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਤੋਂ ਮੁੱਖ ਜਾਣਕਾਰੀ ਦੱਸੋ।,general_change,punjabi
+ਇਨ੍ਹਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਬਾਰੇ ਤੁਸੀਂ ਕੀ ਦੱਸ ਸਕਦੇ ਹੋ?,general_change,punjabi
+ਪਤਾ ਲੱਗੇ ਬਦਲਾਵਾਂ ਦੀ ਇੱਕ ਛੋਟੀ ਰਿਪੋਰਟ ਦਿਓ।,general_change,punjabi
+ਤਸਵੀਰਾਂ ਦੇਖ ਕੇ ਦੱਸੋ ਕਿ ਕੀ ਬਦਲਾਅ ਹੋਇਆ ਹੈ।,general_change,punjabi
+ਸਮੇਂ ਦੇ ਨਾਲ ਇਸ ਥਾਂ ਦਾ ਆਮ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ।,general_change,punjabi
+ਦਿਖ ਰਹੇ ਬਦਲਾਵਾਂ ਨੂੰ ਸੌਖੀ ਭਾਸ਼ਾ ਵਿੱਚ ਸਮਝਾਓ।,general_change,punjabi
+ਦੋਵਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦੀ ਸਮੀਖਿਆ ਕਰਕੇ ਆਪਣੇ ਨਤੀਜੇ ਦੱਸੋ।,general_change,punjabi
+ਬਦਲਾਅ ਦੇ ਪੂਰੇ ਨਤੀਜੇ ਸੰਖੇਪ ਵਿੱਚ ਦੱਸੋ।,general_change,punjabi
+Estimate how much land has been converted into urban areas.,change_area,english
+Calculate the surface area affected by new development.,change_area,english
+How much forest area has been lost?,change_area,english
+Measure the area occupied by newly built structures.,change_area,english
+Find the percentage of land that has changed.,change_area,english
+Calculate the area of newly created roads.,change_area,english
+What is the total area of visible land disturbance?,change_area,english
+Estimate the area of agricultural land converted to buildings.,change_area,english
+How much of the original water body has disappeared?,change_area,english
+Determine the size of the area affected by urban expansion.,change_area,english
+Measure the area where vegetation cover has increased.,change_area,english
+Calculate the total area of newly developed settlements.,change_area,english
+How large is the area affected by construction activity?,change_area,english
+Find the approximate area of all detected changes.,change_area,english
+शहरी क्षेत्र में बदली गई जमीन का क्षेत्रफल कितना है?,change_area,hindi
+नए विकास से प्रभावित सतह का क्षेत्रफल निकालें।,change_area,hindi
+कितना वन क्षेत्र नष्ट हुआ है?,change_area,hindi
+नई बनी संरचनाओं से घिरा क्षेत्र मापिए।,change_area,hindi
+कितने प्रतिशत जमीन में बदलाव हुआ है?,change_area,hindi
+नई सड़कों का कुल क्षेत्रफल बताइए।,change_area,hindi
+जमीन में दिखाई देने वाली गड़बड़ी का क्षेत्र कितना है?,change_area,hindi
+कृषि भूमि का कितना हिस्सा इमारतों में बदल गया है?,change_area,hindi
+मूल जल निकाय का कितना क्षेत्र गायब हो गया है?,change_area,hindi
+शहरी विस्तार से प्रभावित क्षेत्र का आकार बताइए।,change_area,hindi
+वनस्पति का आवरण बढ़ने वाले क्षेत्र को मापें।,change_area,hindi
+नए विकसित आवासीय क्षेत्रों का कुल क्षेत्रफल निकालें।,change_area,hindi
+निर्माण गतिविधि से प्रभावित क्षेत्र कितना बड़ा है?,change_area,hindi
+सभी पहचाने गए बदलावों का अनुमानित क्षेत्र बताइए।,change_area,hindi
+ਸ਼ਹਿਰੀ ਖੇਤਰ ਵਿੱਚ ਬਦਲੀ ਗਈ ਜ਼ਮੀਨ ਦਾ ਖੇਤਰਫਲ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਨਵੇਂ ਵਿਕਾਸ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਸਤ੍ਹਾ ਦਾ ਖੇਤਰਫਲ ਕੱਢੋ।,change_area,punjabi
+ਕਿੰਨਾ ਜੰਗਲੀ ਖੇਤਰ ਨਸ਼ਟ ਹੋਇਆ ਹੈ?,change_area,punjabi
+ਨਵੀਆਂ ਬਣੀਆਂ ਇਮਾਰਤਾਂ ਨਾਲ ਘਿਰਿਆ ਖੇਤਰ ਮਾਪੋ।,change_area,punjabi
+ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਜ਼ਮੀਨ ਵਿੱਚ ਬਦਲਾਅ ਆਇਆ ਹੈ?,change_area,punjabi
+ਨਵੀਆਂ ਸੜਕਾਂ ਦਾ ਕੁੱਲ ਖੇਤਰਫਲ ਦੱਸੋ।,change_area,punjabi
+ਜ਼ਮੀਨ ਵਿੱਚ ਦਿਖ ਰਹੀ ਤਬਦੀਲੀ ਦਾ ਖੇਤਰ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਕਿੰਨੀ ਜ਼ਮੀਨ ਇਮਾਰਤਾਂ ਵਿੱਚ ਬਦਲ ਗਈ ਹੈ?,change_area,punjabi
+ਪੁਰਾਣੇ ਜਲ ਸਰੋਤ ਦਾ ਕਿੰਨਾ ਖੇਤਰ ਗਾਇਬ ਹੋ ਗਿਆ ਹੈ?,change_area,punjabi
+ਸ਼ਹਿਰੀ ਫੈਲਾਅ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰ ਦਾ ਆਕਾਰ ਦੱਸੋ।,change_area,punjabi
+ਬਨਸਪਤੀ ਵਧਣ ਵਾਲੇ ਖੇਤਰ ਨੂੰ ਮਾਪੋ।,change_area,punjabi
+ਨਵੀਆਂ ਵਿਕਸਿਤ ਰਿਹਾਇਸ਼ੀ ਥਾਵਾਂ ਦਾ ਕੁੱਲ ਖੇਤਰਫਲ ਕੱਢੋ।,change_area,punjabi
+ਨਿਰਮਾਣ ਕਾਰਜਾਂ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰ ਕਿੰਨਾ ਵੱਡਾ ਹੈ?,change_area,punjabi
+ਸਾਰੇ ਪਛਾਣੇ ਗਏ ਬਦਲਾਵਾਂ ਦਾ ਅੰਦਾਜ਼ਨ ਖੇਤਰ ਦੱਸੋ।,change_area,punjabi
+Identify the exact locations of newly expanded settlements.,change_location,english
+Where has agricultural land been replaced by buildings?,change_location,english
+Show the places where forest cover has decreased.,change_location,english
+Locate the newly developed industrial areas.,change_location,english
+Point to the regions where roads have been extended.,change_location,english
+Where are the areas with increased vegetation?,change_location,english
+Mark the locations where water has receded.,change_location,english
+Find the places where land use has changed.,change_location,english
+Show where construction activity is concentrated.,change_location,english
+Locate the regions with newly visible structures.,change_location,english
+Where can I find the areas affected by flooding?,change_location,english
+Identify the parts where open land has been occupied.,change_location,english
+Highlight the locations of removed vegetation.,change_location,english
+Show the position of the largest changed region.,change_location,english
+नए फैले हुए आवासीय क्षेत्रों की सही जगह बताइए।,change_location,hindi
+कृषि भूमि की जगह इमारतें कहाँ बनी हैं?,change_location,hindi
+वन क्षेत्र कम होने वाले स्थान दिखाइए।,change_location,hindi
+नए विकसित औद्योगिक क्षेत्रों का पता लगाइए।,change_location,hindi
+जहाँ सड़कों का विस्तार हुआ है उन क्षेत्रों को दिखाएं।,change_location,hindi
+वनस्पति बढ़ने वाले क्षेत्र कहाँ हैं?,change_location,hindi
+जहाँ पानी का स्तर पीछे हटा है उन स्थानों को चिह्नित करें।,change_location,hindi
+भूमि उपयोग में बदलाव वाले स्थान खोजिए।,change_location,hindi
+निर्माण गतिविधि किन क्षेत्रों में अधिक है?,change_location,hindi
+नई दिखाई देने वाली संरचनाओं वाले क्षेत्र खोजें।,change_location,hindi
+बाढ़ से प्रभावित क्षेत्र कहाँ दिखाई देते हैं?,change_location,hindi
+खुली जमीन पर कब्जा किए गए हिस्सों को पहचानें।,change_location,hindi
+वनस्पति हटाए जाने वाले स्थानों को उजागर करें।,change_location,hindi
+सबसे बड़े बदले हुए क्षेत्र की स्थिति दिखाइए।,change_location,hindi
+ਨਵੇਂ ਫੈਲੇ ਹੋਏ ਰਿਹਾਇਸ਼ੀ ਖੇਤਰਾਂ ਦੀ ਸਹੀ ਥਾਂ ਦੱਸੋ।,change_location,punjabi
+ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਦੀ ਥਾਂ ਇਮਾਰਤਾਂ ਕਿੱਥੇ ਬਣੀਆਂ ਹਨ?,change_location,punjabi
+ਜੰਗਲਾਂ ਦਾ ਖੇਤਰ ਘਟਣ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦਿਖਾਓ।,change_location,punjabi
+ਨਵੇਂ ਵਿਕਸਿਤ ਉਦਯੋਗਿਕ ਖੇਤਰ ਲੱਭੋ।,change_location,punjabi
+ਜਿੱਥੇ ਸੜਕਾਂ ਦਾ ਵਿਸਥਾਰ ਹੋਇਆ ਹੈ ਉਹ ਖੇਤਰ ਦਿਖਾਓ।,change_location,punjabi
+ਬਨਸਪਤੀ ਵਧਣ ਵਾਲੇ ਖੇਤਰ ਕਿੱਥੇ ਹਨ?,change_location,punjabi
+ਜਿੱਥੇ ਪਾਣੀ ਪਿੱਛੇ ਹਟਿਆ ਹੈ ਉਹ ਥਾਵਾਂ ਨਿਸ਼ਾਨ ਲਗਾਓ।,change_location,punjabi
+ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਵਿੱਚ ਬਦਲਾਅ ਵਾਲੀਆਂ ਥਾਵਾਂ ਲੱਭੋ।,change_location,punjabi
+ਨਿਰਮਾਣ ਦਾ ਕੰਮ ਕਿਹੜੇ ਖੇਤਰਾਂ ਵਿੱਚ ਜ਼ਿਆਦਾ ਹੈ?,change_location,punjabi
+ਨਵੀਆਂ ਦਿਖ ਰਹੀਆਂ ਬਣਤਰਾਂ ਵਾਲੇ ਖੇਤਰ ਲੱਭੋ।,change_location,punjabi
+ਹੜ੍ਹ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰ ਕਿੱਥੇ ਦਿਖਾਈ ਦਿੰਦੇ ਹਨ?,change_location,punjabi
+ਖੁੱਲ੍ਹੀ ਜ਼ਮੀਨ ਉੱਤੇ ਕਬਜ਼ੇ ਵਾਲੇ ਹਿੱਸਿਆਂ ਦੀ ਪਛਾਣ ਕਰੋ।,change_location,punjabi
+ਬਨਸਪਤੀ ਹਟਾਏ ਜਾਣ ਵਾਲੀਆਂ ਥਾਵਾਂ ਨੂੰ ਉਜਾਗਰ ਕਰੋ।,change_location,punjabi
+ਸਭ ਤੋਂ ਵੱਡੇ ਬਦਲੇ ਹੋਏ ਖੇਤਰ ਦੀ ਸਥਿਤੀ ਦਿਖਾਓ।,change_location,punjabi
+Count the number of newly developed settlements.,change_count,english
+How many areas show a reduction in forest cover?,change_count,english
+Count the separate regions affected by urban growth.,change_count,english
+How many water bodies show visible changes?,change_count,english
+Find the number of newly visible roads.,change_count,english
+How many distinct areas show vegetation growth?,change_count,english
+Count the locations where buildings have disappeared.,change_count,english
+How many regions have undergone land-use conversion?,change_count,english
+Count all visible construction zones.,change_count,english
+How many separate areas show signs of flooding?,change_count,english
+Find the number of changed agricultural plots.,change_count,english
+How many new industrial structures can be seen?,change_count,english
+Count the regions where open land has been developed.,change_count,english
+How many individual change patches were detected?,change_count,english
+नए विकसित आवासीय क्षेत्रों की संख्या गिनिए।,change_count,hindi
+कितने क्षेत्रों में वन क्षेत्र कम हुआ है?,change_count,hindi
+शहरी विकास से प्रभावित अलग-अलग क्षेत्रों को गिनें।,change_count,hindi
+कितने जल निकायों में बदलाव दिखाई देता है?,change_count,hindi
+नई दिखाई देने वाली सड़कों की संख्या बताइए।,change_count,hindi
+वनस्पति बढ़ने वाले अलग-अलग क्षेत्रों की गिनती करें।,change_count,hindi
+कितने स्थानों से इमारतें गायब हुई हैं?,change_count,hindi
+कितने क्षेत्रों में भूमि उपयोग बदला है?,change_count,hindi
+दिखाई देने वाले सभी निर्माण क्षेत्रों को गिनिए।,change_count,hindi
+बाढ़ के संकेत दिखाने वाले कितने क्षेत्र हैं?,change_count,hindi
+बदले हुए कृषि भूखंडों की संख्या बताइए।,change_count,hindi
+कितनी नई औद्योगिक संरचनाएं दिखाई दे रही हैं?,change_count,hindi
+विकसित की गई खुली जमीन वाले क्षेत्रों को गिनें।,change_count,hindi
+बदलाव वाले कितने अलग-अलग हिस्से पहचाने गए?,change_count,hindi
+ਨਵੇਂ ਵਿਕਸਿਤ ਰਿਹਾਇਸ਼ੀ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ।,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਜੰਗਲਾਂ ਦਾ ਰਕਬਾ ਘਟਿਆ ਹੈ?,change_count,punjabi
+ਸ਼ਹਿਰੀ ਵਿਕਾਸ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਵੱਖਰੇ ਖੇਤਰ ਗਿਣੋ।,change_count,punjabi
+ਕਿੰਨੇ ਜਲ ਸਰੋਤਾਂ ਵਿੱਚ ਬਦਲਾਅ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ?,change_count,punjabi
+ਨਵੀਆਂ ਦਿਖ ਰਹੀਆਂ ਸੜਕਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਬਨਸਪਤੀ ਵਧਣ ਵਾਲੇ ਵੱਖਰੇ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ।,change_count,punjabi
+ਕਿੰਨੀਆਂ ਥਾਵਾਂ ਤੋਂ ਇਮਾਰਤਾਂ ਗਾਇਬ ਹੋਈਆਂ ਹਨ?,change_count,punjabi
+ਦਿਖ ਰਹੇ ਸਾਰੇ ਨਿਰਮਾਣ ਖੇਤਰ ਗਿਣੋ।,change_count,punjabi
+ਹੜ੍ਹ ਦੇ ਨਿਸ਼ਾਨ ਦਿਖਾਉਣ ਵਾਲੇ ਕਿੰਨੇ ਖੇਤਰ ਹਨ?,change_count,punjabi
+ਬਦਲੇ ਹੋਏ ਖੇਤੀਬਾੜੀ ਵਾਲੇ ਪਲਾਟਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਕਿੰਨੀਆਂ ਨਵੀਆਂ ਉਦਯੋਗਿਕ ਬਣਤਰਾਂ ਦਿਖਾਈ ਦੇ ਰਹੀਆਂ ਹਨ?,change_count,punjabi
+ਵਿਕਸਿਤ ਕੀਤੀ ਖੁੱਲ੍ਹੀ ਜ਼ਮੀਨ ਵਾਲੇ ਖੇਤਰ ਗਿਣੋ।,change_count,punjabi
+ਬਦਲਾਅ ਵਾਲੇ ਕਿੰਨੇ ਵੱਖਰੇ ਹਿੱਸੇ ਪਛਾਣੇ ਗਏ ਹਨ?,change_count,punjabi
+Compare the expansion of built-up areas in both images.,change_comparison,english
+Which image shows greater forest loss?,change_comparison,english
+Compare the water coverage between the two dates.,change_comparison,english
+How has agricultural land changed in the newer image?,change_comparison,english
+Compare the number of visible structures in both images.,change_comparison,english
+Is the road network more extensive in the second image?,change_comparison,english
+Compare vegetation growth across the two satellite images.,change_comparison,english
+Which image shows more urban development?,change_comparison,english
+Describe the differences in the shoreline between both images.,change_comparison,english
+Compare the distribution of buildings over time.,change_comparison,english
+Has the settlement area expanded or contracted?,change_comparison,english
+Compare the areas of exposed soil in both images.,change_comparison,english
+What differences are visible in the land cover over time?,change_comparison,english
+Compare the overall development between the two dates.,change_comparison,english
+दोनों तस्वीरों में निर्मित क्षेत्रों के विस्तार की तुलना करें।,change_comparison,hindi
+किस तस्वीर में जंगलों का नुकसान अधिक है?,change_comparison,hindi
+दोनों तारीखों के बीच जल क्षेत्र की तुलना करें।,change_comparison,hindi
+नई तस्वीर में कृषि भूमि में क्या बदलाव आया है?,change_comparison,hindi
+दोनों तस्वीरों में दिखाई देने वाली संरचनाओं की तुलना करें।,change_comparison,hindi
+क्या दूसरी तस्वीर में सड़क नेटवर्क अधिक विस्तृत है?,change_comparison,hindi
+दोनों सैटेलाइट तस्वीरों में वनस्पति की वृद्धि की तुलना करें।,change_comparison,hindi
+किस तस्वीर में शहरी विकास अधिक दिखाई देता है?,change_comparison,hindi
+दोनों तस्वीरों में समुद्र तट के अंतर बताइए।,change_comparison,hindi
+समय के साथ इमारतों के वितरण की तुलना करें।,change_comparison,hindi
+क्या आवासीय क्षेत्र का विस्तार हुआ है या कम हुआ है?,change_comparison,hindi
+दोनों तस्वीरों में खुली मिट्टी वाले क्षेत्रों की तुलना करें।,change_comparison,hindi
+समय के साथ भूमि आवरण में क्या अंतर दिखाई देता है?,change_comparison,hindi
+दोनों तारीखों के बीच हुए समग्र विकास की तुलना करें।,change_comparison,hindi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਬਣੇ ਹੋਏ ਖੇਤਰਾਂ ਦੇ ਫੈਲਾਅ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਜੰਗਲਾਂ ਦਾ ਨੁਕਸਾਨ ਜ਼ਿਆਦਾ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਾਰੀਖਾਂ ਵਿਚਕਾਰ ਪਾਣੀ ਵਾਲੇ ਖੇਤਰ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਨਵੀਂ ਤਸਵੀਰ ਵਿੱਚ ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਦਿਖ ਰਹੀਆਂ ਬਣਤਰਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕੀ ਦੂਜੀ ਤਸਵੀਰ ਵਿੱਚ ਸੜਕਾਂ ਦਾ ਜਾਲ ਵਧੇਰੇ ਫੈਲਿਆ ਹੋਇਆ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਵਿੱਚ ਬਨਸਪਤੀ ਦੇ ਵਾਧੇ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਸ਼ਹਿਰੀ ਵਿਕਾਸ ਜ਼ਿਆਦਾ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਸਮੁੰਦਰੀ ਕੰਢੇ ਦੇ ਫਰਕ ਦੱਸੋ।,change_comparison,punjabi
+ਸਮੇਂ ਦੇ ਨਾਲ ਇਮਾਰਤਾਂ ਦੀ ਵੰਡ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕੀ ਰਿਹਾਇਸ਼ੀ ਖੇਤਰ ਵਧਿਆ ਹੈ ਜਾਂ ਘਟਿਆ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਨੰਗੀ ਮਿੱਟੀ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਸਮੇਂ ਦੇ ਨਾਲ ਜ਼ਮੀਨੀ ਢੱਕਣ ਵਿੱਚ ਕੀ ਫਰਕ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਾਰੀਖਾਂ ਵਿਚਕਾਰ ਹੋਏ ਕੁੱਲ ਵਿਕਾਸ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+Please inspect both satellite images and provide an analysis.,general_change,english
+Give me a summary of the land transformation visible here.,general_change,english
+Describe the important findings from this image pair.,general_change,english
+Review the satellite data and explain the observed changes.,general_change,english
+Tell me whether this location has changed significantly.,general_change,english
+Provide an overview of the environmental changes.,general_change,english
+Analyze the changes in the landscape over the observed period.,general_change,english
+Explain the results of comparing these two images.,general_change,english
+Summarize the visible development in this location.,general_change,english
+Describe the overall pattern of change in the area.,general_change,english
+Look at both images and report the main observations.,general_change,english
+Provide a general summary of the detected land changes.,general_change,english
+Explain what the satellite comparison reveals.,general_change,english
+Give me a clear interpretation of these change detection results.,general_change,english
+कृपया दोनों सैटेलाइट तस्वीरों की जांच करके विश्लेषण दें।,general_change,hindi
+यहाँ दिखाई देने वाले भूमि परिवर्तन का सार बताइए।,general_change,hindi
+इन दोनों तस्वीरों से मिली महत्वपूर्ण जानकारी समझाइए।,general_change,hindi
+सैटेलाइट डेटा की समीक्षा करके दिखाई देने वाले बदलाव बताएं।,general_change,hindi
+क्या इस स्थान में महत्वपूर्ण बदलाव हुआ है?,general_change,hindi
+पर्यावरण में हुए बदलावों का विवरण दीजिए।,general_change,hindi
+इस अवधि में भू-दृश्य में आए बदलावों का विश्लेषण करें।,general_change,hindi
+इन दोनों तस्वीरों की तुलना के परिणाम समझाइए।,general_change,hindi
+इस स्थान पर हुए विकास का सार बताइए।,general_change,hindi
+इस क्षेत्र में बदलाव के सामान्य पैटर्न का वर्णन करें।,general_change,hindi
+दोनों तस्वीरों को देखकर मुख्य निष्कर्ष बताइए।,general_change,hindi
+पता लगाए गए भूमि परिवर्तनों का सामान्य सारांश दें।,general_change,hindi
+सैटेलाइट तस्वीरों की तुलना से क्या पता चलता है?,general_change,hindi
+बदलाव पहचानने के परिणामों की स्पष्ट व्याख्या करें।,general_change,hindi
+ਕਿਰਪਾ ਕਰਕੇ ਦੋਵਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਵਿਸ਼ਲੇਸ਼ਣ ਦਿਓ।,general_change,punjabi
+ਇੱਥੇ ਦਿਖ ਰਹੀਆਂ ਜ਼ਮੀਨੀ ਤਬਦੀਲੀਆਂ ਦਾ ਸਾਰ ਦੱਸੋ।,general_change,punjabi
+ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਤੋਂ ਮਿਲੀ ਮਹੱਤਵਪੂਰਨ ਜਾਣਕਾਰੀ ਸਮਝਾਓ।,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਡਾਟੇ ਦੀ ਸਮੀਖਿਆ ਕਰਕੇ ਦਿਖ ਰਹੇ ਬਦਲਾਅ ਦੱਸੋ।,general_change,punjabi
+ਕੀ ਇਸ ਥਾਂ ਵਿੱਚ ਕੋਈ ਵੱਡਾ ਬਦਲਾਅ ਆਇਆ ਹੈ?,general_change,punjabi
+ਵਾਤਾਵਰਣ ਵਿੱਚ ਹੋਈਆਂ ਤਬਦੀਲੀਆਂ ਦਾ ਵੇਰਵਾ ਦਿਓ।,general_change,punjabi
+ਇਸ ਸਮੇਂ ਦੌਰਾਨ ਭੂ-ਦ੍ਰਿਸ਼ ਵਿੱਚ ਆਏ ਬਦਲਾਵਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ।,general_change,punjabi
+ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਦੀ ਤੁਲਨਾ ਦੇ ਨਤੀਜੇ ਸਮਝਾਓ।,general_change,punjabi
+ਇਸ ਥਾਂ ਉੱਤੇ ਹੋਏ ਵਿਕਾਸ ਦਾ ਸਾਰ ਦੱਸੋ।,general_change,punjabi
+ਇਸ ਖੇਤਰ ਵਿੱਚ ਬਦਲਾਅ ਦੇ ਆਮ ਰੁਝਾਨ ਦਾ ਵਰਣਨ ਕਰੋ।,general_change,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਦੇਖ ਕੇ ਮੁੱਖ ਨਤੀਜੇ ਦੱਸੋ।,general_change,punjabi
+ਪਛਾਣੀਆਂ ਗਈਆਂ ਜ਼ਮੀਨੀ ਤਬਦੀਲੀਆਂ ਦਾ ਆਮ ਸਾਰ ਦਿਓ।,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦੀ ਤੁਲਨਾ ਤੋਂ ਕੀ ਪਤਾ ਲੱਗਦਾ ਹੈ?,general_change,punjabi
+ਬਦਲਾਅ ਪਛਾਣਨ ਦੇ ਨਤੀਜਿਆਂ ਦੀ ਸਪੱਸ਼ਟ ਵਿਆਖਿਆ ਕਰੋ।,general_change,punjabi
+Calculate the area of land covered by new buildings.,change_area,english
+Estimate the area affected by mining activity.,change_area,english
+How much land has been converted into roads?,change_area,english
+Measure the area of newly cleared forest.,change_area,english
+Find the total area of visible vegetation loss.,change_area,english
+What area has been affected by urban expansion?,change_area,english
+Calculate the area of newly formed water bodies.,change_area,english
+Estimate the area of land affected by erosion.,change_area,english
+How much agricultural land has changed?,change_area,english
+Measure the area of new construction near the settlement.,change_area,english
+Find the area where green cover has disappeared.,change_area,english
+Calculate the total changed surface area.,change_area,english
+How much land has been occupied by new infrastructure?,change_area,english
+Estimate the size of the changed region in hectares.,change_area,english
+नई इमारतों से ढकी जमीन का क्षेत्रफल निकालिए।,change_area,hindi
+खनन गतिविधि से प्रभावित क्षेत्र कितना है?,change_area,hindi
+सड़कों में बदली गई जमीन का क्षेत्रफल बताइए।,change_area,hindi
+कितने क्षेत्र से जंगल साफ किया गया है?,change_area,hindi
+वनस्पति के नुकसान का कुल क्षेत्रफल निकालें।,change_area,hindi
+शहरी विस्तार से कितनी जमीन प्रभावित हुई है?,change_area,hindi
+नए बने जल निकायों का क्षेत्रफल बताइए।,change_area,hindi
+कटाव से प्रभावित जमीन का क्षेत्र मापिए।,change_area,hindi
+कृषि भूमि के कितने हिस्से में बदलाव आया है?,change_area,hindi
+बस्ती के पास हुए नए निर्माण का क्षेत्रफल मापें।,change_area,hindi
+हरियाली गायब होने वाले क्षेत्र का पता लगाइए।,change_area,hindi
+बदली हुई सतह का कुल क्षेत्रफल निकालें।,change_area,hindi
+नई आधारभूत संरचनाओं ने कितनी जमीन घेर ली है?,change_area,hindi
+बदले हुए क्षेत्र का आकार हेक्टेयर में बताइए।,change_area,hindi
+ਨਵੀਆਂ ਇਮਾਰਤਾਂ ਨਾਲ ਢੱਕੀ ਜ਼ਮੀਨ ਦਾ ਖੇਤਰਫਲ ਕੱਢੋ।,change_area,punjabi
+ਖਣਨ ਦੇ ਕੰਮ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਸੜਕਾਂ ਵਿੱਚ ਬਦਲੀ ਗਈ ਜ਼ਮੀਨ ਦਾ ਖੇਤਰਫਲ ਦੱਸੋ।,change_area,punjabi
+ਕਿੰਨੇ ਖੇਤਰ ਵਿੱਚੋਂ ਜੰਗਲ ਸਾਫ਼ ਕੀਤਾ ਗਿਆ ਹੈ?,change_area,punjabi
+ਬਨਸਪਤੀ ਦੇ ਨੁਕਸਾਨ ਦਾ ਕੁੱਲ ਖੇਤਰਫਲ ਕੱਢੋ।,change_area,punjabi
+ਸ਼ਹਿਰੀ ਫੈਲਾਅ ਨਾਲ ਕਿੰਨੀ ਜ਼ਮੀਨ ਪ੍ਰਭਾਵਿਤ ਹੋਈ ਹੈ?,change_area,punjabi
+ਨਵੇਂ ਬਣੇ ਜਲ ਸਰੋਤਾਂ ਦਾ ਖੇਤਰਫਲ ਦੱਸੋ।,change_area,punjabi
+ਜ਼ਮੀਨ ਦੇ ਖੁਰਨ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰ ਮਾਪੋ।,change_area,punjabi
+ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਦੇ ਕਿੰਨੇ ਹਿੱਸੇ ਵਿੱਚ ਬਦਲਾਅ ਆਇਆ ਹੈ?,change_area,punjabi
+ਬਸਤੀ ਨੇੜੇ ਹੋਏ ਨਵੇਂ ਨਿਰਮਾਣ ਦਾ ਖੇਤਰਫਲ ਮਾਪੋ।,change_area,punjabi
+ਹਰਿਆਵਲ ਗਾਇਬ ਹੋਣ ਵਾਲੇ ਖੇਤਰ ਦਾ ਪਤਾ ਲਗਾਓ।,change_area,punjabi
+ਬਦਲੀ ਹੋਈ ਸਤ੍ਹਾ ਦਾ ਕੁੱਲ ਖੇਤਰਫਲ ਕੱਢੋ।,change_area,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਨੇ ਕਿੰਨੀ ਜ਼ਮੀਨ ਘੇਰੀ ਹੈ?,change_area,punjabi
+ਬਦਲੇ ਹੋਏ ਖੇਤਰ ਦਾ ਆਕਾਰ ਹੈਕਟੇਅਰ ਵਿੱਚ ਦੱਸੋ।,change_area,punjabi
+Where has mining activity caused visible changes?,change_location,english
+Show the locations of newly cleared land.,change_location,english
+Locate the areas where roads have been constructed.,change_location,english
+Mark the places where agricultural fields have changed.,change_location,english
+Where has the forest boundary moved?,change_location,english
+Identify the locations of newly formed water bodies.,change_location,english
+Show the regions affected by soil erosion.,change_location,english
+Where are the new buildings near the river?,change_location,english
+Locate the areas where vegetation has disappeared.,change_location,english
+Highlight the places where settlements have expanded.,change_location,english
+Find the location of the largest construction zone.,change_location,english
+Show the areas where bare soil has appeared.,change_location,english
+Where can the changes in the coastline be seen?,change_location,english
+Identify the areas with new infrastructure.,change_location,english
+खनन गतिविधि से बदलाव कहाँ दिखाई दे रहा है?,change_location,hindi
+नई साफ की गई जमीन के स्थान दिखाइए।,change_location,hindi
+जहाँ सड़कें बनाई गई हैं उन क्षेत्रों को खोजें।,change_location,hindi
+बदले हुए कृषि खेतों के स्थान चिह्नित करें।,change_location,hindi
+जंगल की सीमा कहाँ बदली है?,change_location,hindi
+नए बने जल निकायों के स्थान पहचानें।,change_location,hindi
+मिट्टी के कटाव से प्रभावित क्षेत्रों को दिखाएं।,change_location,hindi
+नदी के पास नई इमारतें कहाँ हैं?,change_location,hindi
+जहाँ वनस्पति गायब हुई है उन स्थानों को खोजें।,change_location,hindi
+फैली हुई बस्तियों वाले स्थानों को उजागर करें।,change_location,hindi
+सबसे बड़े निर्माण क्षेत्र की जगह बताइए।,change_location,hindi
+जहाँ खाली मिट्टी दिखाई देने लगी है वे क्षेत्र दिखाएं।,change_location,hindi
+समुद्र तट में बदलाव कहाँ दिखाई देता है?,change_location,hindi
+नई आधारभूत संरचनाओं वाले क्षेत्रों की पहचान करें।,change_location,hindi
+ਖਣਨ ਕਾਰਨ ਬਦਲਾਅ ਕਿੱਥੇ ਦਿਖਾਈ ਦੇ ਰਿਹਾ ਹੈ?,change_location,punjabi
+ਨਵੀਂ ਸਾਫ਼ ਕੀਤੀ ਜ਼ਮੀਨ ਦੀਆਂ ਥਾਵਾਂ ਦਿਖਾਓ।,change_location,punjabi
+ਜਿੱਥੇ ਸੜਕਾਂ ਬਣਾਈਆਂ ਗਈਆਂ ਹਨ ਉਹ ਖੇਤਰ ਲੱਭੋ।,change_location,punjabi
+ਬਦਲੇ ਹੋਏ ਖੇਤੀਬਾੜੀ ਦੇ ਖੇਤਾਂ ਦੀਆਂ ਥਾਵਾਂ ਨਿਸ਼ਾਨ ਲਗਾਓ।,change_location,punjabi
+ਜੰਗਲ ਦੀ ਹੱਦ ਕਿੱਥੇ ਬਦਲੀ ਹੈ?,change_location,punjabi
+ਨਵੇਂ ਬਣੇ ਜਲ ਸਰੋਤਾਂ ਦੀਆਂ ਥਾਵਾਂ ਪਛਾਣੋ।,change_location,punjabi
+ਮਿੱਟੀ ਦੇ ਖੁਰਨ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰ ਦਿਖਾਓ।,change_location,punjabi
+ਦਰਿਆ ਦੇ ਨੇੜੇ ਨਵੀਆਂ ਇਮਾਰਤਾਂ ਕਿੱਥੇ ਹਨ?,change_location,punjabi
+ਜਿੱਥੇ ਬਨਸਪਤੀ ਗਾਇਬ ਹੋਈ ਹੈ ਉਹ ਥਾਵਾਂ ਲੱਭੋ।,change_location,punjabi
+ਫੈਲੀਆਂ ਹੋਈਆਂ ਬਸਤੀਆਂ ਵਾਲੀਆਂ ਥਾਵਾਂ ਉਜਾਗਰ ਕਰੋ।,change_location,punjabi
+ਸਭ ਤੋਂ ਵੱਡੇ ਨਿਰਮਾਣ ਖੇਤਰ ਦੀ ਥਾਂ ਦੱਸੋ।,change_location,punjabi
+ਜਿੱਥੇ ਨੰਗੀ ਮਿੱਟੀ ਦਿਖਣ ਲੱਗੀ ਹੈ ਉਹ ਖੇਤਰ ਦਿਖਾਓ।,change_location,punjabi
+ਸਮੁੰਦਰੀ ਕੰਢੇ ਵਿੱਚ ਬਦਲਾਅ ਕਿੱਥੇ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ?,change_location,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਪਛਾਣ ਕਰੋ।,change_location,punjabi
+Count the newly constructed roads.,change_count,english
+How many agricultural plots show changes?,change_count,english
+Count the regions affected by mining.,change_count,english
+How many areas show forest clearing?,change_count,english
+Find the number of newly formed water bodies.,change_count,english
+Count the locations where soil erosion is visible.,change_count,english
+How many settlements have expanded?,change_count,english
+Count the newly built structures near the river.,change_count,english
+How many separate areas show vegetation loss?,change_count,english
+Find the number of regions with new infrastructure.,change_count,english
+Count the areas where bare soil has appeared.,change_count,english
+How many construction zones are visible?,change_count,english
+Count the locations where the coastline has changed.,change_count,english
+How many distinct regions show land conversion?,change_count,english
+नई बनी सड़कों की गिनती कीजिए।,change_count,hindi
+कितने कृषि भूखंडों में बदलाव दिखाई देता है?,change_count,hindi
+खनन से प्रभावित क्षेत्रों की संख्या बताइए।,change_count,hindi
+कितने स्थानों पर जंगल साफ किया गया है?,change_count,hindi
+नए बने जल निकाय कितने हैं?,change_count,hindi
+मिट्टी का कटाव दिखाने वाले स्थानों को गिनें।,change_count,hindi
+कितनी बस्तियों का विस्तार हुआ है?,change_count,hindi
+नदी के पास बनी नई संरचनाओं की गिनती करें।,change_count,hindi
+कितने अलग-अलग क्षेत्रों में वनस्पति कम हुई है?,change_count,hindi
+नई आधारभूत संरचनाओं वाले क्षेत्रों की संख्या बताएं।,change_count,hindi
+कितने क्षेत्रों में खाली मिट्टी दिखाई दे रही है?,change_count,hindi
+दिखाई देने वाले निर्माण क्षेत्रों को गिनिए।,change_count,hindi
+कितने स्थानों पर समुद्र तट बदला है?,change_count,hindi
+भूमि परिवर्तन दिखाने वाले अलग-अलग क्षेत्रों की संख्या बताइए।,change_count,hindi
+ਨਵੀਆਂ ਬਣੀਆਂ ਸੜਕਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ।,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤੀਬਾੜੀ ਵਾਲੇ ਪਲਾਟਾਂ ਵਿੱਚ ਬਦਲਾਅ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ?,change_count,punjabi
+ਖਣਨ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਕਿੰਨੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਜੰਗਲ ਸਾਫ਼ ਕੀਤਾ ਗਿਆ ਹੈ?,change_count,punjabi
+ਨਵੇਂ ਬਣੇ ਜਲ ਸਰੋਤ ਕਿੰਨੇ ਹਨ?,change_count,punjabi
+ਮਿੱਟੀ ਦਾ ਖੁਰਨਾ ਦਿਖਾਉਣ ਵਾਲੀਆਂ ਥਾਵਾਂ ਗਿਣੋ।,change_count,punjabi
+ਕਿੰਨੀਆਂ ਬਸਤੀਆਂ ਦਾ ਵਿਸਥਾਰ ਹੋਇਆ ਹੈ?,change_count,punjabi
+ਦਰਿਆ ਨੇੜੇ ਬਣੀਆਂ ਨਵੀਆਂ ਬਣਤਰਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ।,change_count,punjabi
+ਕਿੰਨੇ ਵੱਖਰੇ ਖੇਤਰਾਂ ਵਿੱਚ ਬਨਸਪਤੀ ਘਟੀ ਹੈ?,change_count,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਨੰਗੀ ਮਿੱਟੀ ਦਿਖਾਈ ਦੇ ਰਹੀ ਹੈ?,change_count,punjabi
+ਦਿਖ ਰਹੇ ਨਿਰਮਾਣ ਖੇਤਰ ਗਿਣੋ।,change_count,punjabi
+ਕਿੰਨੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਸਮੁੰਦਰੀ ਕੰਢਾ ਬਦਲਿਆ ਹੈ?,change_count,punjabi
+ਜ਼ਮੀਨ ਦੀ ਤਬਦੀਲੀ ਦਿਖਾਉਣ ਵਾਲੇ ਵੱਖਰੇ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+Compare the forest boundaries in both satellite images.,change_comparison,english
+How has mining activity changed between the two dates?,change_comparison,english
+Compare the expansion of roads in both images.,change_comparison,english
+Which image shows more agricultural land?,change_comparison,english
+Compare the water body boundaries across both images.,change_comparison,english
+Has vegetation increased or decreased between the images?,change_comparison,english
+Compare the settlement growth in the two images.,change_comparison,english
+Which image shows more exposed soil?,change_comparison,english
+Compare the construction activity near the river.,change_comparison,english
+Describe the changes in the coastline between the two dates.,change_comparison,english
+Compare the distribution of green cover in both images.,change_comparison,english
+Has the amount of built-up land increased?,change_comparison,english
+Compare the areas affected by erosion.,change_comparison,english
+Explain the differences in infrastructure development.,change_comparison,english
+दोनों तस्वीरों में जंगल की सीमाओं की तुलना करें।,change_comparison,hindi
+दोनों तारीखों के बीच खनन गतिविधि में क्या बदलाव आया?,change_comparison,hindi
+दोनों तस्वीरों में सड़कों के विस्तार की तुलना करें।,change_comparison,hindi
+किस तस्वीर में कृषि भूमि अधिक दिखाई देती है?,change_comparison,hindi
+दोनों तस्वीरों में जल निकायों की सीमाओं की तुलना करें।,change_comparison,hindi
+तस्वीरों के बीच वनस्पति बढ़ी है या घटी है?,change_comparison,hindi
+दोनों तस्वीरों में बस्ती के विकास की तुलना करें।,change_comparison,hindi
+किस तस्वीर में खुली मिट्टी अधिक दिखाई देती है?,change_comparison,hindi
+नदी के पास निर्माण गतिविधि की तुलना करें।,change_comparison,hindi
+दोनों तारीखों के बीच समुद्र तट में आए बदलाव बताइए।,change_comparison,hindi
+दोनों तस्वीरों में हरियाली के वितरण की तुलना करें।,change_comparison,hindi
+क्या निर्मित जमीन का क्षेत्र बढ़ा है?,change_comparison,hindi
+कटाव से प्रभावित क्षेत्रों की तुलना करें।,change_comparison,hindi
+आधारभूत संरचना के विकास में अंतर समझाइए।,change_comparison,hindi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਜੰਗਲਾਂ ਦੀਆਂ ਹੱਦਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਦੋਵਾਂ ਤਾਰੀਖਾਂ ਵਿਚਕਾਰ ਖਣਨ ਦੇ ਕੰਮ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਸੜਕਾਂ ਦੇ ਫੈਲਾਅ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਜ਼ਿਆਦਾ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਜਲ ਸਰੋਤਾਂ ਦੀਆਂ ਹੱਦਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਤਸਵੀਰਾਂ ਵਿਚਕਾਰ ਬਨਸਪਤੀ ਵਧੀ ਹੈ ਜਾਂ ਘਟੀ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਬਸਤੀ ਦੇ ਵਿਕਾਸ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਨੰਗੀ ਮਿੱਟੀ ਜ਼ਿਆਦਾ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ?,change_comparison,punjabi
+ਦਰਿਆ ਨੇੜੇ ਨਿਰਮਾਣ ਦੇ ਕੰਮ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਦੋਵਾਂ ਤਾਰੀਖਾਂ ਵਿਚਕਾਰ ਸਮੁੰਦਰੀ ਕੰਢੇ ਵਿੱਚ ਆਏ ਬਦਲਾਅ ਦੱਸੋ।,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਹਰਿਆਵਲ ਦੀ ਵੰਡ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕੀ ਬਣੀ ਹੋਈ ਜ਼ਮੀਨ ਦਾ ਖੇਤਰ ਵਧਿਆ ਹੈ?,change_comparison,punjabi
+ਜ਼ਮੀਨ ਦੇ ਖੁਰਨ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਦੇ ਵਿਕਾਸ ਵਿੱਚ ਫਰਕ ਸਮਝਾਓ।,change_comparison,punjabi
+Study both satellite images and describe the overall scene.,general_change,english
+Give an overview of the visible landscape transformation.,general_change,english
+Analyze the differences and summarize the important findings.,general_change,english
+Review these images for changes in land cover.,general_change,english
+Describe the major environmental changes in this location.,general_change,english
+Provide a simple explanation of the image analysis.,general_change,english
+Tell me what happened to this area over time.,general_change,english
+Summarize the results of the satellite image analysis.,general_change,english
+Examine the image pair and report your observations.,general_change,english
+Give me a general assessment of the changed landscape.,general_change,english
+Explain the main patterns visible in these images.,general_change,english
+Analyze the overall transformation of this location.,general_change,english
+Provide a short description of the detected changes.,general_change,english
+Review the two images and explain the visible differences.,general_change,english
+दोनों सैटेलाइट तस्वीरों का अध्ययन करके पूरे दृश्य का वर्णन करें।,general_change,hindi
+भू-दृश्य में दिखाई देने वाले बदलावों का सार दीजिए।,general_change,hindi
+अंतर का विश्लेषण करके महत्वपूर्ण निष्कर्ष बताइए।,general_change,hindi
+भूमि आवरण में बदलाव के लिए इन तस्वीरों की जांच करें।,general_change,hindi
+इस स्थान में हुए प्रमुख पर्यावरणीय बदलाव बताइए।,general_change,hindi
+तस्वीरों के विश्लेषण को आसान भाषा में समझाइए।,general_change,hindi
+समय के साथ इस क्षेत्र में क्या हुआ है?,general_change,hindi
+सैटेलाइट तस्वीरों के विश्लेषण का परिणाम बताइए।,general_change,hindi
+दोनों तस्वीरों को देखकर अपने निरीक्षण बताइए।,general_change,hindi
+बदले हुए भू-दृश्य का सामान्य आकलन करें।,general_change,hindi
+इन तस्वीरों में दिखाई देने वाले मुख्य पैटर्न समझाइए।,general_change,hindi
+इस स्थान के समग्र परिवर्तन का विश्लेषण करें।,general_change,hindi
+पहचाने गए बदलावों का संक्षिप्त विवरण दीजिए।,general_change,hindi
+दोनों तस्वीरों की समीक्षा करके दिखाई देने वाले अंतर बताइए।,general_change,hindi
+ਦੋਵਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦਾ ਅਧਿਐਨ ਕਰਕੇ ਪੂਰੇ ਦ੍ਰਿਸ਼ ਦਾ ਵਰਣਨ ਕਰੋ।,general_change,punjabi
+ਭੂ-ਦ੍ਰਿਸ਼ ਵਿੱਚ ਦਿਖ ਰਹੀਆਂ ਤਬਦੀਲੀਆਂ ਦਾ ਸਾਰ ਦਿਓ।,general_change,punjabi
+ਫਰਕਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਕੇ ਮਹੱਤਵਪੂਰਨ ਨਤੀਜੇ ਦੱਸੋ।,general_change,punjabi
+ਜ਼ਮੀਨੀ ਢੱਕਣ ਵਿੱਚ ਬਦਲਾਅ ਲਈ ਇਨ੍ਹਾਂ ਤਸਵੀਰਾਂ ਦੀ ਜਾਂਚ ਕਰੋ।,general_change,punjabi
+ਇਸ ਥਾਂ ਵਿੱਚ ਹੋਈਆਂ ਮੁੱਖ ਵਾਤਾਵਰਣਕ ਤਬਦੀਲੀਆਂ ਦੱਸੋ।,general_change,punjabi
+ਤਸਵੀਰਾਂ ਦੇ ਵਿਸ਼ਲੇਸ਼ਣ ਨੂੰ ਸੌਖੀ ਭਾਸ਼ਾ ਵਿੱਚ ਸਮਝਾਓ।,general_change,punjabi
+ਸਮੇਂ ਦੇ ਨਾਲ ਇਸ ਖੇਤਰ ਵਿੱਚ ਕੀ ਹੋਇਆ ਹੈ?,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦੇ ਵਿਸ਼ਲੇਸ਼ਣ ਦਾ ਨਤੀਜਾ ਦੱਸੋ।,general_change,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਦੇਖ ਕੇ ਆਪਣੇ ਨਿਰੀਖਣ ਦੱਸੋ।,general_change,punjabi
+ਬਦਲੇ ਹੋਏ ਭੂ-ਦ੍ਰਿਸ਼ ਦਾ ਆਮ ਮੁਲਾਂਕਣ ਕਰੋ।,general_change,punjabi
+ਇਨ੍ਹਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਦਿਖ ਰਹੇ ਮੁੱਖ ਰੁਝਾਨ ਸਮਝਾਓ।,general_change,punjabi
+ਇਸ ਥਾਂ ਦੇ ਸਮੁੱਚੇ ਬਦਲਾਅ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ।,general_change,punjabi
+ਪਛਾਣੇ ਗਏ ਬਦਲਾਵਾਂ ਦਾ ਸੰਖੇਪ ਵੇਰਵਾ ਦਿਓ।,general_change,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਦੀ ਸਮੀਖਿਆ ਕਰਕੇ ਦਿਖ ਰਹੇ ਫਰਕ ਦੱਸੋ।,general_change,punjabi
+Estimate the area of newly developed residential land.,change_area,english
+Calculate the area of forest converted into farmland.,change_area,english
+How much land has been affected by road construction?,change_area,english
+Measure the area of newly expanded urban settlements.,change_area,english
+Find the total area of water loss in the image.,change_area,english
+Estimate the area covered by new industrial buildings.,change_area,english
+How much vegetation has been removed from this region?,change_area,english
+Calculate the area of land affected by flooding.,change_area,english
+Measure the area of newly created agricultural fields.,change_area,english
+Find the approximate area of the changed coastline.,change_area,english
+How much land has been converted into built-up space?,change_area,english
+Calculate the total area affected by deforestation.,change_area,english
+Estimate the area of newly constructed infrastructure.,change_area,english
+Determine the area of visible changes in hectares.,change_area,english
+नई विकसित आवासीय जमीन का क्षेत्रफल बताइए।,change_area,hindi
+जंगल से खेती की जमीन में बदले क्षेत्र की गणना करें।,change_area,hindi
+सड़क निर्माण से कितनी जमीन प्रभावित हुई है?,change_area,hindi
+नए फैले शहरी क्षेत्रों का क्षेत्रफल मापिए।,change_area,hindi
+तस्वीर में पानी के घटने का कुल क्षेत्र कितना है?,change_area,hindi
+नई औद्योगिक इमारतों से ढका क्षेत्र कितना है?,change_area,hindi
+इस क्षेत्र से कितनी वनस्पति हटाई गई है?,change_area,hindi
+बाढ़ से प्रभावित जमीन का क्षेत्रफल निकालें।,change_area,hindi
+नए बने कृषि क्षेत्रों का क्षेत्रफल मापिए।,change_area,hindi
+बदले हुए समुद्र तट का अनुमानित क्षेत्र बताइए।,change_area,hindi
+कितनी जमीन निर्मित क्षेत्र में बदल गई है?,change_area,hindi
+वनों की कटाई से प्रभावित कुल क्षेत्रफल निकालें।,change_area,hindi
+नए बने बुनियादी ढांचे का क्षेत्रफल बताइए।,change_area,hindi
+दिखाई देने वाले बदलावों का क्षेत्र हेक्टेयर में बताएं।,change_area,hindi
+ਨਵੇਂ ਵਿਕਸਿਤ ਰਿਹਾਇਸ਼ੀ ਖੇਤਰ ਦੀ ਜ਼ਮੀਨ ਦਾ ਰਕਬਾ ਦੱਸੋ।,change_area,punjabi
+ਜੰਗਲ ਤੋਂ ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਵਿੱਚ ਬਦਲੇ ਖੇਤਰ ਦੀ ਗਣਨਾ ਕਰੋ।,change_area,punjabi
+ਸੜਕਾਂ ਦੇ ਨਿਰਮਾਣ ਨਾਲ ਕਿੰਨੀ ਜ਼ਮੀਨ ਪ੍ਰਭਾਵਿਤ ਹੋਈ ਹੈ?,change_area,punjabi
+ਨਵੇਂ ਫੈਲੇ ਸ਼ਹਿਰੀ ਖੇਤਰਾਂ ਦਾ ਰਕਬਾ ਮਾਪੋ।,change_area,punjabi
+ਤਸਵੀਰ ਵਿੱਚ ਪਾਣੀ ਘਟਣ ਦਾ ਕੁੱਲ ਖੇਤਰ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਨਵੀਆਂ ਉਦਯੋਗਿਕ ਇਮਾਰਤਾਂ ਨਾਲ ਢੱਕਿਆ ਖੇਤਰ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਇਸ ਖੇਤਰ ਵਿੱਚੋਂ ਕਿੰਨੀ ਬਨਸਪਤੀ ਹਟਾਈ ਗਈ ਹੈ?,change_area,punjabi
+ਹੜ੍ਹ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਜ਼ਮੀਨ ਦਾ ਰਕਬਾ ਕੱਢੋ।,change_area,punjabi
+ਨਵੇਂ ਬਣੇ ਖੇਤੀਬਾੜੀ ਖੇਤਰਾਂ ਦਾ ਰਕਬਾ ਮਾਪੋ।,change_area,punjabi
+ਬਦਲੇ ਹੋਏ ਸਮੁੰਦਰੀ ਕੰਢੇ ਦਾ ਅੰਦਾਜ਼ਨ ਖੇਤਰ ਦੱਸੋ।,change_area,punjabi
+ਕਿੰਨੀ ਜ਼ਮੀਨ ਬਣੇ ਹੋਏ ਖੇਤਰ ਵਿੱਚ ਬਦਲ ਗਈ ਹੈ?,change_area,punjabi
+ਜੰਗਲਾਂ ਦੀ ਕਟਾਈ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਕੁੱਲ ਰਕਬਾ ਕੱਢੋ।,change_area,punjabi
+ਨਵੇਂ ਬਣੇ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਦਾ ਰਕਬਾ ਦੱਸੋ।,change_area,punjabi
+ਦਿਖ ਰਹੇ ਬਦਲਾਵਾਂ ਦਾ ਖੇਤਰ ਹੈਕਟੇਅਰ ਵਿੱਚ ਦੱਸੋ।,change_area,punjabi
+Locate the areas where residential development has expanded.,change_location,english
+Show the places where forests have turned into farmland.,change_location,english
+Where has road construction changed the landscape?,change_location,english
+Identify the areas affected by recent flooding.,change_location,english
+Mark the locations of newly built industrial facilities.,change_location,english
+Where has vegetation cover increased?,change_location,english
+Find the regions where water coverage has decreased.,change_location,english
+Show the places where agricultural fields have appeared.,change_location,english
+Locate the areas with visible coastal changes.,change_location,english
+Where has open land been replaced by buildings?,change_location,english
+Highlight the regions affected by deforestation.,change_location,english
+Identify the locations of new infrastructure.,change_location,english
+Show where the settlement boundary has expanded.,change_location,english
+Find the places where large changes are visible.,change_location,english
+जहाँ आवासीय विकास बढ़ा है उन क्षेत्रों को दिखाइए।,change_location,hindi
+जंगल की जगह खेती की जमीन बनने वाले स्थान दिखाएं।,change_location,hindi
+सड़क निर्माण से भू-दृश्य कहाँ बदला है?,change_location,hindi
+हाल की बाढ़ से प्रभावित क्षेत्रों की पहचान करें।,change_location,hindi
+नई औद्योगिक सुविधाओं के स्थान चिह्नित करें।,change_location,hindi
+कहाँ वनस्पति का आवरण बढ़ा है?,change_location,hindi
+जिन क्षेत्रों में पानी कम हुआ है उन्हें खोजें।,change_location,hindi
+जहाँ नए कृषि खेत दिखाई दिए हैं वे स्थान दिखाएं।,change_location,hindi
+समुद्र तट में बदलाव वाले क्षेत्रों का पता लगाएं।,change_location,hindi
+खुली जमीन की जगह इमारतें कहाँ बनी हैं?,change_location,hindi
+वनों की कटाई से प्रभावित क्षेत्रों को उजागर करें।,change_location,hindi
+नए बुनियादी ढांचे के स्थानों की पहचान करें।,change_location,hindi
+बस्ती की सीमा कहाँ बढ़ी है?,change_location,hindi
+जहाँ बड़े बदलाव दिखाई दे रहे हैं उन स्थानों को खोजें।,change_location,hindi
+ਜਿੱਥੇ ਰਿਹਾਇਸ਼ੀ ਵਿਕਾਸ ਵਧਿਆ ਹੈ ਉਹ ਖੇਤਰ ਦਿਖਾਓ।,change_location,punjabi
+ਜੰਗਲਾਂ ਦੀ ਥਾਂ ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਬਣਨ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦਿਖਾਓ।,change_location,punjabi
+ਸੜਕਾਂ ਦੇ ਨਿਰਮਾਣ ਨਾਲ ਭੂ-ਦ੍ਰਿਸ਼ ਕਿੱਥੇ ਬਦਲਿਆ ਹੈ?,change_location,punjabi
+ਹਾਲੀਆ ਹੜ੍ਹ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰਾਂ ਦੀ ਪਛਾਣ ਕਰੋ।,change_location,punjabi
+ਨਵੀਆਂ ਉਦਯੋਗਿਕ ਸਹੂਲਤਾਂ ਦੀਆਂ ਥਾਵਾਂ ਨਿਸ਼ਾਨ ਲਗਾਓ।,change_location,punjabi
+ਕਿੱਥੇ ਬਨਸਪਤੀ ਦਾ ਢੱਕਣ ਵਧਿਆ ਹੈ?,change_location,punjabi
+ਜਿਨ੍ਹਾਂ ਖੇਤਰਾਂ ਵਿੱਚ ਪਾਣੀ ਘਟਿਆ ਹੈ ਉਹ ਲੱਭੋ।,change_location,punjabi
+ਜਿੱਥੇ ਨਵੇਂ ਖੇਤੀਬਾੜੀ ਦੇ ਖੇਤ ਦਿਖੇ ਹਨ ਉਹ ਥਾਵਾਂ ਦਿਖਾਓ।,change_location,punjabi
+ਸਮੁੰਦਰੀ ਕੰਢੇ ਵਿੱਚ ਬਦਲਾਅ ਵਾਲੇ ਖੇਤਰ ਲੱਭੋ।,change_location,punjabi
+ਖੁੱਲ੍ਹੀ ਜ਼ਮੀਨ ਦੀ ਥਾਂ ਇਮਾਰਤਾਂ ਕਿੱਥੇ ਬਣੀਆਂ ਹਨ?,change_location,punjabi
+ਜੰਗਲਾਂ ਦੀ ਕਟਾਈ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰ ਉਜਾਗਰ ਕਰੋ।,change_location,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦੀ ਪਛਾਣ ਕਰੋ।,change_location,punjabi
+ਬਸਤੀ ਦੀ ਹੱਦ ਕਿੱਥੇ ਵਧੀ ਹੈ?,change_location,punjabi
+ਜਿੱਥੇ ਵੱਡੇ ਬਦਲਾਅ ਦਿਖਾਈ ਦੇ ਰਹੇ ਹਨ ਉਹ ਥਾਵਾਂ ਲੱਭੋ।,change_location,punjabi
+Count the areas where residential development has increased.,change_count,english
+How many forest areas were converted into farmland?,change_count,english
+Count the locations affected by road construction.,change_count,english
+How many regions show signs of flooding?,change_count,english
+Count the newly constructed industrial facilities.,change_count,english
+How many areas show increased vegetation cover?,change_count,english
+Count the water bodies that have become smaller.,change_count,english
+How many new agricultural fields are visible?,change_count,english
+Count the regions with coastal changes.,change_count,english
+How many areas show buildings replacing open land?,change_count,english
+Count the locations affected by forest clearing.,change_count,english
+How many new infrastructure sites are visible?,change_count,english
+Count the settlements that have expanded.,change_count,english
+How many regions show major landscape changes?,change_count,english
+कितने क्षेत्रों में आवासीय विकास बढ़ा है?,change_count,hindi
+कितने वन क्षेत्रों को कृषि भूमि में बदला गया है?,change_count,hindi
+सड़क निर्माण से प्रभावित स्थानों को गिनें।,change_count,hindi
+कितने क्षेत्रों में बाढ़ के संकेत दिखाई देते हैं?,change_count,hindi
+नई औद्योगिक सुविधाओं की संख्या बताइए।,change_count,hindi
+कितने क्षेत्रों में वनस्पति का आवरण बढ़ा है?,change_count,hindi
+कितने जल निकायों का आकार छोटा हुआ है?,change_count,hindi
+कितने नए कृषि खेत दिखाई दे रहे हैं?,change_count,hindi
+समुद्र तट में बदलाव वाले क्षेत्रों को गिनिए।,change_count,hindi
+कितने क्षेत्रों में खुली जमीन की जगह इमारतें बनी हैं?,change_count,hindi
+जंगल साफ किए जाने से प्रभावित स्थानों की संख्या बताइए।,change_count,hindi
+नई आधारभूत संरचना वाले कितने स्थान दिखाई देते हैं?,change_count,hindi
+कितने क्षेत्रों में भू-दृश्य में बड़े बदलाव आए हैं?,change_count,hindi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਰਿਹਾਇਸ਼ੀ ਵਿਕਾਸ ਵਧਿਆ ਹੈ?,change_count,punjabi
+ਕਿੰਨੇ ਜੰਗਲੀ ਖੇਤਰ ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਵਿੱਚ ਬਦਲੇ ਗਏ ਹਨ?,change_count,punjabi
+ਸੜਕਾਂ ਦੇ ਨਿਰਮਾਣ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਥਾਵਾਂ ਗਿਣੋ।,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਹੜ੍ਹ ਦੇ ਸੰਕੇਤ ਦਿਖਾਈ ਦਿੰਦੇ ਹਨ?,change_count,punjabi
+ਨਵੀਆਂ ਉਦਯੋਗਿਕ ਸਹੂਲਤਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਬਨਸਪਤੀ ਦਾ ਢੱਕਣ ਵਧਿਆ ਹੈ?,change_count,punjabi
+ਕਿੰਨੇ ਜਲ ਸਰੋਤਾਂ ਦਾ ਆਕਾਰ ਛੋਟਾ ਹੋ ਗਿਆ ਹੈ?,change_count,punjabi
+ਕਿੰਨੇ ਨਵੇਂ ਖੇਤੀਬਾੜੀ ਦੇ ਖੇਤ ਦਿਖਾਈ ਦੇ ਰਹੇ ਹਨ?,change_count,punjabi
+ਸਮੁੰਦਰੀ ਕੰਢੇ ਵਿੱਚ ਬਦਲਾਅ ਵਾਲੇ ਖੇਤਰ ਗਿਣੋ।,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਖੁੱਲ੍ਹੀ ਜ਼ਮੀਨ ਦੀ ਥਾਂ ਇਮਾਰਤਾਂ ਬਣੀਆਂ ਹਨ?,change_count,punjabi
+ਜੰਗਲ ਸਾਫ਼ ਹੋਣ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਥਾਵਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਵਾਲੀਆਂ ਕਿੰਨੀਆਂ ਥਾਵਾਂ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ?,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਭੂ-ਦ੍ਰਿਸ਼ ਵਿੱਚ ਵੱਡੇ ਬਦਲਾਅ ਆਏ ਹਨ?,change_count,punjabi
+Compare residential development between the two images.,change_comparison,english
+Compare forest-to-farmland conversion across both dates.,change_comparison,english
+Which image shows more road construction?,change_comparison,english
+Compare the areas affected by flooding.,change_comparison,english
+Which image contains more industrial buildings?,change_comparison,english
+Compare vegetation coverage in the two satellite images.,change_comparison,english
+How has the size of water bodies changed?,change_comparison,english
+Compare the number of agricultural fields in both images.,change_comparison,english
+Describe the changes along the coastline.,change_comparison,english
+Compare open land and built-up land between the images.,change_comparison,english
+Compare the development of infrastructure over time.,change_comparison,english
+How has the settlement boundary changed between the images?,change_comparison,english
+Explain the major landscape differences between both dates.,change_comparison,english
+दोनों तस्वीरों में आवासीय विकास की तुलना करें।,change_comparison,hindi
+दोनों तारीखों में जंगल से कृषि भूमि में बदलाव की तुलना करें।,change_comparison,hindi
+किस तस्वीर में सड़क निर्माण अधिक दिखाई देता है?,change_comparison,hindi
+बाढ़ से प्रभावित क्षेत्रों की तुलना करें।,change_comparison,hindi
+किस तस्वीर में औद्योगिक इमारतें अधिक हैं?,change_comparison,hindi
+दोनों सैटेलाइट तस्वीरों में वनस्पति आवरण की तुलना करें।,change_comparison,hindi
+जल निकायों के आकार में क्या बदलाव आया है?,change_comparison,hindi
+दोनों तस्वीरों में कृषि खेतों की संख्या की तुलना करें।,change_comparison,hindi
+समुद्र तट के किनारे हुए बदलावों का वर्णन करें।,change_comparison,hindi
+दोनों तस्वीरों में खुली और निर्मित जमीन की तुलना करें।,change_comparison,hindi
+समय के साथ बुनियादी ढांचे के विकास की तुलना करें।,change_comparison,hindi
+दोनों तस्वीरों के बीच बस्ती की सीमा कैसे बदली है?,change_comparison,hindi
+दोनों तारीखों के बीच भू-दृश्य के मुख्य अंतर बताइए।,change_comparison,hindi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਰਿਹਾਇਸ਼ੀ ਵਿਕਾਸ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਦੋਵਾਂ ਤਾਰੀਖਾਂ ਵਿੱਚ ਜੰਗਲ ਤੋਂ ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਵਿੱਚ ਬਦਲਾਅ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਸੜਕਾਂ ਦਾ ਨਿਰਮਾਣ ਵਧੇਰੇ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ?,change_comparison,punjabi
+ਹੜ੍ਹ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਉਦਯੋਗਿਕ ਇਮਾਰਤਾਂ ਜ਼ਿਆਦਾ ਹਨ?,change_comparison,punjabi
+ਦੋਵਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਵਿੱਚ ਬਨਸਪਤੀ ਦੇ ਢੱਕਣ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਜਲ ਸਰੋਤਾਂ ਦੇ ਆਕਾਰ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਖੇਤੀਬਾੜੀ ਦੇ ਖੇਤਾਂ ਦੀ ਗਿਣਤੀ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਸਮੁੰਦਰੀ ਕੰਢੇ ਦੇ ਨਾਲ ਹੋਏ ਬਦਲਾਵਾਂ ਦਾ ਵਰਣਨ ਕਰੋ।,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਖੁੱਲ੍ਹੀ ਅਤੇ ਬਣੀ ਹੋਈ ਜ਼ਮੀਨ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਜੰਗਲਾਂ ਦਾ ਨੁਕਸਾਨ ਵਧੇਰੇ ਹੈ?,change_comparison,punjabi
+ਸਮੇਂ ਦੇ ਨਾਲ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਦੇ ਵਿਕਾਸ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿਚਕਾਰ ਬਸਤੀ ਦੀ ਹੱਦ ਕਿਵੇਂ ਬਦਲੀ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਾਰੀਖਾਂ ਵਿਚਕਾਰ ਭੂ-ਦ੍ਰਿਸ਼ ਦੇ ਮੁੱਖ ਫਰਕ ਦੱਸੋ।,change_comparison,punjabi
+Analyze both images and provide a report on land changes.,general_change,english
+Describe the overall transformation visible in this region.,general_change,english
+Review the satellite images and explain the main findings.,general_change,english
+Give me an overview of changes in the natural landscape.,general_change,english
+Summarize the detected changes in a few sentences.,general_change,english
+Explain the results of comparing the two satellite images.,general_change,english
+Analyze the visible changes around the settlement.,general_change,english
+Describe the major changes in land use.,general_change,english
+Provide a general report about this area's development.,general_change,english
+Tell me what the image pair reveals about this location.,general_change,english
+Examine the satellite data and summarize your observations.,general_change,english
+Give an overall assessment of the changes in this region.,general_change,english
+Explain the landscape changes in straightforward language.,general_change,english
+Prepare a short summary of the image comparison.,general_change,english
+दोनों तस्वीरों का विश्लेषण करके भूमि परिवर्तन की रिपोर्ट दें।,general_change,hindi
+इस क्षेत्र में दिखाई देने वाले समग्र बदलाव का वर्णन करें।,general_change,hindi
+सैटेलाइट तस्वीरों की समीक्षा करके मुख्य निष्कर्ष बताइए।,general_change,hindi
+प्राकृतिक भू-दृश्य में हुए बदलावों का सार दीजिए।,general_change,hindi
+पहचाने गए बदलावों को कुछ वाक्यों में समझाइए।,general_change,hindi
+दोनों सैटेलाइट तस्वीरों की तुलना के परिणाम बताइए।,general_change,hindi
+बस्ती के आसपास दिखाई देने वाले बदलावों का विश्लेषण करें।,general_change,hindi
+भूमि उपयोग में हुए मुख्य बदलावों का वर्णन करें।,general_change,hindi
+इस क्षेत्र के विकास पर एक सामान्य रिपोर्ट दें।,general_change,hindi
+इन दोनों तस्वीरों से इस स्थान के बारे में क्या पता चलता है?,general_change,hindi
+सैटेलाइट डेटा की जांच करके अपने निरीक्षण का सार बताइए।,general_change,hindi
+इस क्षेत्र में हुए बदलावों का समग्र आकलन करें।,general_change,hindi
+भू-दृश्य में हुए बदलावों को सरल भाषा में समझाइए।,general_change,hindi
+तस्वीरों की तुलना का एक छोटा सारांश तैयार करें।,general_change,hindi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਕੇ ਜ਼ਮੀਨੀ ਤਬਦੀਲੀਆਂ ਦੀ ਰਿਪੋਰਟ ਦਿਓ।,general_change,punjabi
+ਇਸ ਖੇਤਰ ਵਿੱਚ ਦਿਖ ਰਹੇ ਸਮੁੱਚੇ ਬਦਲਾਅ ਦਾ ਵਰਣਨ ਕਰੋ।,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦੀ ਸਮੀਖਿਆ ਕਰਕੇ ਮੁੱਖ ਨਤੀਜੇ ਦੱਸੋ।,general_change,punjabi
+ਕੁਦਰਤੀ ਭੂ-ਦ੍ਰਿਸ਼ ਵਿੱਚ ਹੋਈਆਂ ਤਬਦੀਲੀਆਂ ਦਾ ਸਾਰ ਦਿਓ।,general_change,punjabi
+ਪਛਾਣੇ ਗਏ ਬਦਲਾਵਾਂ ਨੂੰ ਕੁਝ ਵਾਕਾਂ ਵਿੱਚ ਸਮਝਾਓ।,general_change,punjabi
+ਦੋਵਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦੀ ਤੁਲਨਾ ਦੇ ਨਤੀਜੇ ਦੱਸੋ।,general_change,punjabi
+ਬਸਤੀ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦਿਖ ਰਹੇ ਬਦਲਾਵਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ।,general_change,punjabi
+ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਵਿੱਚ ਹੋਏ ਮੁੱਖ ਬਦਲਾਵਾਂ ਦਾ ਵਰਣਨ ਕਰੋ।,general_change,punjabi
+ਇਸ ਖੇਤਰ ਦੇ ਵਿਕਾਸ ਬਾਰੇ ਇੱਕ ਆਮ ਰਿਪੋਰਟ ਦਿਓ।,general_change,punjabi
+ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਤੋਂ ਇਸ ਥਾਂ ਬਾਰੇ ਕੀ ਪਤਾ ਲੱਗਦਾ ਹੈ?,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਡਾਟੇ ਦੀ ਜਾਂਚ ਕਰਕੇ ਆਪਣੇ ਨਿਰੀਖਣਾਂ ਦਾ ਸਾਰ ਦਿਓ।,general_change,punjabi
+ਇਸ ਖੇਤਰ ਵਿੱਚ ਹੋਏ ਬਦਲਾਵਾਂ ਦਾ ਸਮੁੱਚਾ ਮੁਲਾਂਕਣ ਕਰੋ।,general_change,punjabi
+ਭੂ-ਦ੍ਰਿਸ਼ ਵਿੱਚ ਹੋਈਆਂ ਤਬਦੀਲੀਆਂ ਨੂੰ ਸੌਖੀ ਭਾਸ਼ਾ ਵਿੱਚ ਸਮਝਾਓ।,general_change,punjabi
+ਤਸਵੀਰਾਂ ਦੀ ਤੁਲਨਾ ਦਾ ਇੱਕ ਛੋਟਾ ਸਾਰ ਤਿਆਰ ਕਰੋ।,general_change,punjabi
+Calculate the area of newly built housing complexes.,change_area,english
+Estimate the land area affected by urban expansion.,change_area,english
+How much forest land has been cleared?,change_area,english
+Measure the area of newly developed roads and highways.,change_area,english
+Find the area where agricultural land has disappeared.,change_area,english
+Calculate the area of newly expanded settlements.,change_area,english
+How much land has been affected by industrial development?,change_area,english
+Estimate the area of vegetation that has returned.,change_area,english
+Measure the area of land covered by new infrastructure.,change_area,english
+Find the total area affected by water expansion.,change_area,english
+Calculate the area of visible construction changes.,change_area,english
+How much land has changed from forest to urban use?,change_area,english
+Estimate the area of newly created open spaces.,change_area,english
+Determine the total area of land transformation.,change_area,english
+नए आवासीय परिसरों से ढकी जमीन का क्षेत्रफल निकालें।,change_area,hindi
+शहरी विस्तार से प्रभावित जमीन का अनुमानित क्षेत्र बताएं।,change_area,hindi
+कितनी वन भूमि साफ की गई है?,change_area,hindi
+नई सड़कों और राजमार्गों का क्षेत्रफल मापिए।,change_area,hindi
+कितने क्षेत्र से कृषि भूमि गायब हुई है?,change_area,hindi
+फैली हुई बस्तियों का कुल क्षेत्रफल बताइए।,change_area,hindi
+औद्योगिक विकास से कितनी जमीन प्रभावित हुई है?,change_area,hindi
+दोबारा उगी वनस्पति का क्षेत्रफल बताइए।,change_area,hindi
+नए बुनियादी ढांचे से ढकी जमीन मापिए।,change_area,hindi
+पानी के विस्तार से प्रभावित कुल क्षेत्र कितना है?,change_area,hindi
+निर्माण में हुए बदलावों का क्षेत्रफल निकालें।,change_area,hindi
+कितनी जमीन जंगल से शहरी उपयोग में बदल गई है?,change_area,hindi
+नए बने खुले स्थानों का क्षेत्रफल बताइए।,change_area,hindi
+जमीन में हुए कुल परिवर्तन का क्षेत्रफल निकालें।,change_area,hindi
+ਨਵੇਂ ਰਿਹਾਇਸ਼ੀ ਕੰਪਲੈਕਸਾਂ ਨਾਲ ਢੱਕੀ ਜ਼ਮੀਨ ਦਾ ਰਕਬਾ ਕੱਢੋ।,change_area,punjabi
+ਸ਼ਹਿਰੀ ਫੈਲਾਅ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਜ਼ਮੀਨ ਦਾ ਅੰਦਾਜ਼ਨ ਰਕਬਾ ਦੱਸੋ।,change_area,punjabi
+ਕਿੰਨੀ ਜੰਗਲੀ ਜ਼ਮੀਨ ਸਾਫ਼ ਕੀਤੀ ਗਈ ਹੈ?,change_area,punjabi
+ਨਵੀਆਂ ਸੜਕਾਂ ਅਤੇ ਹਾਈਵੇਅ ਦਾ ਖੇਤਰਫਲ ਮਾਪੋ।,change_area,punjabi
+ਕਿੰਨੇ ਖੇਤਰ ਵਿੱਚੋਂ ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਗਾਇਬ ਹੋਈ ਹੈ?,change_area,punjabi
+ਫੈਲੀਆਂ ਹੋਈਆਂ ਬਸਤੀਆਂ ਦਾ ਕੁੱਲ ਰਕਬਾ ਦੱਸੋ।,change_area,punjabi
+ਉਦਯੋਗਿਕ ਵਿਕਾਸ ਨਾਲ ਕਿੰਨੀ ਜ਼ਮੀਨ ਪ੍ਰਭਾਵਿਤ ਹੋਈ ਹੈ?,change_area,punjabi
+ਮੁੜ ਉੱਗੀ ਬਨਸਪਤੀ ਦਾ ਖੇਤਰਫਲ ਦੱਸੋ।,change_area,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਨਾਲ ਢੱਕੀ ਜ਼ਮੀਨ ਮਾਪੋ।,change_area,punjabi
+ਪਾਣੀ ਦੇ ਫੈਲਾਅ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਕੁੱਲ ਖੇਤਰ ਕਿੰਨਾ ਹੈ?,change_area,punjabi
+ਨਿਰਮਾਣ ਵਿੱਚ ਹੋਏ ਬਦਲਾਵਾਂ ਦਾ ਖੇਤਰਫਲ ਕੱਢੋ।,change_area,punjabi
+ਕਿੰਨੀ ਜ਼ਮੀਨ ਜੰਗਲ ਤੋਂ ਸ਼ਹਿਰੀ ਵਰਤੋਂ ਵਿੱਚ ਬਦਲ ਗਈ ਹੈ?,change_area,punjabi
+ਨਵੀਆਂ ਬਣੀਆਂ ਖੁੱਲ੍ਹੀਆਂ ਥਾਵਾਂ ਦਾ ਰਕਬਾ ਦੱਸੋ।,change_area,punjabi
+ਜ਼ਮੀਨ ਵਿੱਚ ਹੋਈ ਕੁੱਲ ਤਬਦੀਲੀ ਦਾ ਖੇਤਰਫਲ ਕੱਢੋ।,change_area,punjabi
+Show the locations of newly built housing complexes.,change_location,english
+Where has urban expansion taken place?,change_location,english
+Locate the areas where forest land was cleared.,change_location,english
+Mark the newly constructed roads and highways.,change_location,english
+Where has agricultural land disappeared?,change_location,english
+Identify the regions where settlements have expanded.,change_location,english
+Show the places affected by industrial development.,change_location,english
+Where has vegetation started growing again?,change_location,english
+Locate the areas occupied by new infrastructure.,change_location,english
+Show where water coverage has expanded.,change_location,english
+Find the locations of visible construction changes.,change_location,english
+Where has forest land been converted into urban areas?,change_location,english
+Identify the newly created open spaces.,change_location,english
+Show the regions with major land transformation.,change_location,english
+नई आवासीय इमारतों के स्थान दिखाइए।,change_location,hindi
+शहरी विस्तार किन जगहों पर हुआ है?,change_location,hindi
+जहाँ वन भूमि साफ की गई है उन क्षेत्रों को खोजें।,change_location,hindi
+नई बनी सड़कों और राजमार्गों को चिह्नित करें।,change_location,hindi
+कृषि भूमि कहाँ गायब हुई है?,change_location,hindi
+फैली हुई बस्तियों वाले क्षेत्रों की पहचान करें।,change_location,hindi
+औद्योगिक विकास से प्रभावित स्थान दिखाएं।,change_location,hindi
+जहाँ वनस्पति दोबारा उगने लगी है वे स्थान खोजें।,change_location,hindi
+नए बुनियादी ढांचे से घिरे क्षेत्रों का पता लगाएं।,change_location,hindi
+जहाँ पानी का फैलाव बढ़ा है वे स्थान दिखाएं।,change_location,hindi
+निर्माण में हुए बदलावों के स्थान खोजें।,change_location,hindi
+वन भूमि को शहरी क्षेत्र में बदले जाने वाले स्थान बताएं।,change_location,hindi
+नए बने खुले स्थानों की पहचान करें।,change_location,hindi
+जमीन में बड़े बदलाव वाले क्षेत्रों को दिखाएं।,change_location,hindi
+ਨਵੀਆਂ ਰਿਹਾਇਸ਼ੀ ਇਮਾਰਤਾਂ ਦੀਆਂ ਥਾਵਾਂ ਦਿਖਾਓ।,change_location,punjabi
+ਸ਼ਹਿਰੀ ਫੈਲਾਅ ਕਿਹੜੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਹੋਇਆ ਹੈ?,change_location,punjabi
+ਜਿੱਥੇ ਜੰਗਲੀ ਜ਼ਮੀਨ ਸਾਫ਼ ਕੀਤੀ ਗਈ ਹੈ ਉਹ ਖੇਤਰ ਲੱਭੋ।,change_location,punjabi
+ਨਵੀਆਂ ਬਣੀਆਂ ਸੜਕਾਂ ਅਤੇ ਹਾਈਵੇਅ ਨਿਸ਼ਾਨ ਲਗਾਓ।,change_location,punjabi
+ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਕਿੱਥੇ ਗਾਇਬ ਹੋਈ ਹੈ?,change_location,punjabi
+ਫੈਲੀਆਂ ਹੋਈਆਂ ਬਸਤੀਆਂ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਪਛਾਣ ਕਰੋ।,change_location,punjabi
+ਉਦਯੋਗਿਕ ਵਿਕਾਸ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਥਾਵਾਂ ਦਿਖਾਓ।,change_location,punjabi
+ਜਿੱਥੇ ਬਨਸਪਤੀ ਮੁੜ ਉੱਗਣੀ ਸ਼ੁਰੂ ਹੋਈ ਹੈ ਉਹ ਥਾਵਾਂ ਲੱਭੋ।,change_location,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਨਾਲ ਘਿਰੇ ਖੇਤਰ ਲੱਭੋ।,change_location,punjabi
+ਜਿੱਥੇ ਪਾਣੀ ਦਾ ਫੈਲਾਅ ਵਧਿਆ ਹੈ ਉਹ ਥਾਵਾਂ ਦਿਖਾਓ।,change_location,punjabi
+ਨਿਰਮਾਣ ਵਿੱਚ ਹੋਏ ਬਦਲਾਵਾਂ ਦੀਆਂ ਥਾਵਾਂ ਲੱਭੋ।,change_location,punjabi
+ਜੰਗਲੀ ਜ਼ਮੀਨ ਨੂੰ ਸ਼ਹਿਰੀ ਖੇਤਰ ਵਿੱਚ ਬਦਲਣ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦੱਸੋ।,change_location,punjabi
+ਨਵੀਆਂ ਬਣੀਆਂ ਖੁੱਲ੍ਹੀਆਂ ਥਾਵਾਂ ਦੀ ਪਛਾਣ ਕਰੋ।,change_location,punjabi
+ਜ਼ਮੀਨ ਵਿੱਚ ਵੱਡੇ ਬਦਲਾਅ ਵਾਲੇ ਖੇਤਰ ਦਿਖਾਓ।,change_location,punjabi
+Count the newly built housing complexes.,change_count,english
+How many regions show urban expansion?,change_count,english
+Count the areas where forest land was cleared.,change_count,english
+How many new roads and highways are visible?,change_count,english
+Count the agricultural areas that disappeared.,change_count,english
+Count the regions affected by industrial development.,change_count,english
+How many areas show vegetation regrowth?,change_count,english
+Count the locations occupied by new infrastructure.,change_count,english
+How many regions show an increase in water coverage?,change_count,english
+Count the areas with visible construction changes.,change_count,english
+How many regions show forest-to-urban conversion?,change_count,english
+Count the newly created open spaces.,change_count,english
+How many areas show major land transformation?,change_count,english
+नई आवासीय इमारतों की संख्या गिनिए।,change_count,hindi
+कितने क्षेत्रों में शहरी विस्तार हुआ है?,change_count,hindi
+कितने क्षेत्रों में वन भूमि साफ की गई है?,change_count,hindi
+कितनी नई सड़कें और राजमार्ग दिखाई दे रहे हैं?,change_count,hindi
+गायब हुए कृषि क्षेत्रों की संख्या बताइए।,change_count,hindi
+औद्योगिक विकास से प्रभावित क्षेत्रों को गिनें।,change_count,hindi
+कितने क्षेत्रों में वनस्पति दोबारा उगी है?,change_count,hindi
+नए बुनियादी ढांचे वाले स्थानों की संख्या बताइए।,change_count,hindi
+कितने क्षेत्रों में पानी का फैलाव बढ़ा है?,change_count,hindi
+निर्माण में बदलाव वाले क्षेत्रों को गिनिए।,change_count,hindi
+कितने क्षेत्रों में जंगल शहरी जमीन में बदले हैं?,change_count,hindi
+नए बने खुले स्थानों की संख्या बताइए।,change_count,hindi
+कितने क्षेत्रों में जमीन में बड़े बदलाव हुए हैं?,change_count,hindi
+ਨਵੀਆਂ ਰਿਹਾਇਸ਼ੀ ਇਮਾਰਤਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ।,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਸ਼ਹਿਰੀ ਫੈਲਾਅ ਹੋਇਆ ਹੈ?,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਜੰਗਲੀ ਜ਼ਮੀਨ ਸਾਫ਼ ਕੀਤੀ ਗਈ ਹੈ?,change_count,punjabi
+ਕਿੰਨੀਆਂ ਨਵੀਆਂ ਸੜਕਾਂ ਅਤੇ ਹਾਈਵੇਅ ਦਿਖਾਈ ਦੇ ਰਹੇ ਹਨ?,change_count,punjabi
+ਗਾਇਬ ਹੋਏ ਖੇਤੀਬਾੜੀ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਉਦਯੋਗਿਕ ਵਿਕਾਸ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਖੇਤਰ ਗਿਣੋ।,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਬਨਸਪਤੀ ਮੁੜ ਉੱਗੀ ਹੈ?,change_count,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਪਾਣੀ ਦਾ ਫੈਲਾਅ ਵਧਿਆ ਹੈ?,change_count,punjabi
+ਨਿਰਮਾਣ ਵਿੱਚ ਬਦਲਾਅ ਵਾਲੇ ਖੇਤਰ ਗਿਣੋ।,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਜੰਗਲ ਸ਼ਹਿਰੀ ਜ਼ਮੀਨ ਵਿੱਚ ਬਦਲੇ ਹਨ?,change_count,punjabi
+ਨਵੀਆਂ ਬਣੀਆਂ ਖੁੱਲ੍ਹੀਆਂ ਥਾਵਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਜ਼ਮੀਨ ਵਿੱਚ ਵੱਡੇ ਬਦਲਾਅ ਆਏ ਹਨ?,change_count,punjabi
+Compare the newly built housing areas in both images.,change_comparison,english
+Which image shows greater urban expansion?,change_comparison,english
+Compare the amount of cleared forest land.,change_comparison,english
+Which image contains more newly constructed roads?,change_comparison,english
+Compare the agricultural land remaining in both images.,change_comparison,english
+How has settlement growth changed between the two dates?,change_comparison,english
+Compare industrial development in the two images.,change_comparison,english
+Which image shows more vegetation regrowth?,change_comparison,english
+Compare the distribution of new infrastructure.,change_comparison,english
+How has water coverage changed between the images?,change_comparison,english
+Compare the construction activity visible in both images.,change_comparison,english
+Which image shows more forest converted into urban land?,change_comparison,english
+Compare the open spaces visible in both images.,change_comparison,english
+Explain the overall land transformation between the two dates.,change_comparison,english
+दोनों तस्वीरों में नए आवासीय क्षेत्रों की तुलना करें।,change_comparison,hindi
+किस तस्वीर में शहरी विस्तार अधिक है?,change_comparison,hindi
+साफ की गई वन भूमि की मात्रा की तुलना करें।,change_comparison,hindi
+किस तस्वीर में नई सड़कें अधिक दिखाई देती हैं?,change_comparison,hindi
+दोनों तस्वीरों में बची हुई कृषि भूमि की तुलना करें।,change_comparison,hindi
+दोनों तारीखों के बीच बस्ती के विकास में क्या बदलाव आया?,change_comparison,hindi
+दोनों तस्वीरों में औद्योगिक विकास की तुलना करें।,change_comparison,hindi
+किस तस्वीर में वनस्पति दोबारा अधिक उगी है?,change_comparison,hindi
+नए बुनियादी ढांचे के वितरण की तुलना करें।,change_comparison,hindi
+दोनों तस्वीरों के बीच पानी के फैलाव में क्या बदलाव आया?,change_comparison,hindi
+दोनों तस्वीरों में दिखाई देने वाली निर्माण गतिविधि की तुलना करें।,change_comparison,hindi
+किस तस्वीर में अधिक जंगल शहरी जमीन में बदला है?,change_comparison,hindi
+दोनों तस्वीरों में खुले स्थानों की तुलना करें।,change_comparison,hindi
+दोनों तारीखों के बीच जमीन में हुए समग्र बदलाव समझाइए।,change_comparison,hindi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਨਵੇਂ ਰਿਹਾਇਸ਼ੀ ਖੇਤਰਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਸ਼ਹਿਰੀ ਫੈਲਾਅ ਵਧੇਰੇ ਹੈ?,change_comparison,punjabi
+ਸਾਫ਼ ਕੀਤੀ ਗਈ ਜੰਗਲੀ ਜ਼ਮੀਨ ਦੀ ਮਾਤਰਾ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਨਵੀਆਂ ਸੜਕਾਂ ਵਧੇਰੇ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਬਚੀ ਹੋਈ ਖੇਤੀਬਾੜੀ ਵਾਲੀ ਜ਼ਮੀਨ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਦੋਵਾਂ ਤਾਰੀਖਾਂ ਵਿਚਕਾਰ ਬਸਤੀ ਦੇ ਵਿਕਾਸ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਉਦਯੋਗਿਕ ਵਿਕਾਸ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਬਨਸਪਤੀ ਮੁੜ ਵਧੇਰੇ ਉੱਗੀ ਹੈ?,change_comparison,punjabi
+ਨਵੇਂ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਦੀ ਵੰਡ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿਚਕਾਰ ਪਾਣੀ ਦੇ ਫੈਲਾਅ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਦਿਖ ਰਹੀ ਨਿਰਮਾਣ ਗਤੀਵਿਧੀ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਵਧੇਰੇ ਜੰਗਲ ਸ਼ਹਿਰੀ ਜ਼ਮੀਨ ਵਿੱਚ ਬਦਲਿਆ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਖੁੱਲ੍ਹੀਆਂ ਥਾਵਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਦੋਵਾਂ ਤਾਰੀਖਾਂ ਵਿਚਕਾਰ ਜ਼ਮੀਨ ਵਿੱਚ ਹੋਈ ਸਮੁੱਚੀ ਤਬਦੀਲੀ ਸਮਝਾਓ।,change_comparison,punjabi
+Review both images and summarize the main land changes.,general_change,english
+Describe how this landscape has developed over time.,general_change,english
+Analyze the overall changes visible in this satellite image pair.,general_change,english
+Give me a brief report about this area's transformation.,general_change,english
+Explain the main observations from the satellite comparison.,general_change,english
+Summarize the changes in the natural and built environment.,general_change,english
+Tell me what differences are visible in the two images.,general_change,english
+Provide an overall interpretation of the land changes.,general_change,english
+Describe the changes that have occurred around this location.,general_change,english
+Analyze the satellite images and share the key findings.,general_change,english
+Give a summary of the landscape changes in this region.,general_change,english
+Explain the major observations from these images.,general_change,english
+Prepare a general overview of the detected changes.,general_change,english
+Describe the overall condition of the area across both dates.,general_change,english
+दोनों तस्वीरों की समीक्षा करके भूमि में हुए मुख्य बदलाव बताइए।,general_change,hindi
+समय के साथ इस भू-दृश्य का विकास कैसे हुआ है?,general_change,hindi
+इन दोनों सैटेलाइट तस्वीरों में दिखाई देने वाले बदलावों का विश्लेषण करें।,general_change,hindi
+इस क्षेत्र में हुए परिवर्तन पर एक संक्षिप्त रिपोर्ट दें।,general_change,hindi
+सैटेलाइट तस्वीरों की तुलना से मिले मुख्य निरीक्षण समझाइए।,general_change,hindi
+प्राकृतिक और निर्मित वातावरण में हुए बदलावों का सार दें।,general_change,hindi
+दोनों तस्वीरों में कौन-कौन से अंतर दिखाई देते हैं?,general_change,hindi
+भूमि में हुए बदलावों की समग्र व्याख्या करें।,general_change,hindi
+इस स्थान के आसपास हुए परिवर्तनों का वर्णन करें।,general_change,hindi
+सैटेलाइट तस्वीरों का विश्लेषण करके मुख्य निष्कर्ष बताइए।,general_change,hindi
+इस क्षेत्र में भू-दृश्य के बदलावों का सारांश दें।,general_change,hindi
+इन तस्वीरों से मिले प्रमुख निरीक्षण समझाइए।,general_change,hindi
+पहचाने गए बदलावों का सामान्य विवरण तैयार करें।,general_change,hindi
+दोनों तारीखों में इस क्षेत्र की समग्र स्थिति बताइए।,general_change,hindi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਦੀ ਸਮੀਖਿਆ ਕਰਕੇ ਜ਼ਮੀਨ ਵਿੱਚ ਹੋਏ ਮੁੱਖ ਬਦਲਾਅ ਦੱਸੋ।,general_change,punjabi
+ਸਮੇਂ ਦੇ ਨਾਲ ਇਸ ਭੂ-ਦ੍ਰਿਸ਼ ਦਾ ਵਿਕਾਸ ਕਿਵੇਂ ਹੋਇਆ ਹੈ?,general_change,punjabi
+ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਵਿੱਚ ਦਿਖ ਰਹੇ ਬਦਲਾਵਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ।,general_change,punjabi
+ਇਸ ਖੇਤਰ ਵਿੱਚ ਹੋਈ ਤਬਦੀਲੀ ਬਾਰੇ ਇੱਕ ਸੰਖੇਪ ਰਿਪੋਰਟ ਦਿਓ।,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦੀ ਤੁਲਨਾ ਤੋਂ ਮਿਲੇ ਮੁੱਖ ਨਿਰੀਖਣ ਸਮਝਾਓ।,general_change,punjabi
+ਕੁਦਰਤੀ ਅਤੇ ਬਣੇ ਹੋਏ ਵਾਤਾਵਰਣ ਵਿੱਚ ਹੋਈਆਂ ਤਬਦੀਲੀਆਂ ਦਾ ਸਾਰ ਦਿਓ।,general_change,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਕਿਹੜੇ-ਕਿਹੜੇ ਫਰਕ ਦਿਖਾਈ ਦਿੰਦੇ ਹਨ?,general_change,punjabi
+ਜ਼ਮੀਨ ਵਿੱਚ ਹੋਏ ਬਦਲਾਵਾਂ ਦੀ ਸਮੁੱਚੀ ਵਿਆਖਿਆ ਕਰੋ।,general_change,punjabi
+ਇਸ ਥਾਂ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਹੋਈਆਂ ਤਬਦੀਲੀਆਂ ਦਾ ਵਰਣਨ ਕਰੋ।,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਕੇ ਮੁੱਖ ਨਤੀਜੇ ਦੱਸੋ।,general_change,punjabi
+ਇਸ ਖੇਤਰ ਵਿੱਚ ਭੂ-ਦ੍ਰਿਸ਼ ਦੇ ਬਦਲਾਵਾਂ ਦਾ ਸਾਰ ਦਿਓ।,general_change,punjabi
+ਇਨ੍ਹਾਂ ਤਸਵੀਰਾਂ ਤੋਂ ਮਿਲੇ ਮੁੱਖ ਨਿਰੀਖਣ ਸਮਝਾਓ।,general_change,punjabi
+ਪਛਾਣੇ ਗਏ ਬਦਲਾਵਾਂ ਦਾ ਆਮ ਵੇਰਵਾ ਤਿਆਰ ਕਰੋ।,general_change,punjabi
+ਦੋਵਾਂ ਤਾਰੀਖਾਂ ਵਿੱਚ ਇਸ ਖੇਤਰ ਦੀ ਸਮੁੱਚੀ ਸਥਿਤੀ ਦੱਸੋ।,general_change,punjabi
+Calculate the area of newly developed land.,change_area,english
+Measure the area affected by construction.,change_area,english
+Estimate the total area of visible changes.,change_area,english
+नई इमारतों से प्रभावित जमीन का क्षेत्रफल बताइए।,change_area,hindi
+वन क्षेत्र में कितनी कमी आई है?,change_area,hindi
+बदले हुए क्षेत्र का कुल आकार निकालें।,change_area,hindi
+ਨਵੇਂ ਨਿਰਮਾਣ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਜ਼ਮੀਨ ਦਾ ਰਕਬਾ ਦੱਸੋ।,change_area,punjabi
+ਜੰਗਲਾਂ ਦੇ ਖੇਤਰ ਵਿੱਚ ਕਿੰਨੀ ਕਮੀ ਆਈ ਹੈ?,change_area,punjabi
+ਬਦਲੇ ਹੋਏ ਖੇਤਰ ਦਾ ਕੁੱਲ ਰਕਬਾ ਕੱਢੋ।,change_area,punjabi
+Where did the new construction appear?,change_location,english
+Show the locations of vegetation loss.,change_location,english
+Locate the areas where roads have expanded.,change_location,english
+Identify the regions with visible land changes.,change_location,english
+नई इमारतें किन स्थानों पर दिखाई देती हैं?,change_location,hindi
+वनस्पति कम होने वाले स्थान दिखाइए।,change_location,hindi
+जहाँ सड़कों का विस्तार हुआ है उन क्षेत्रों को खोजें।,change_location,hindi
+ਨਵੀਆਂ ਇਮਾਰਤਾਂ ਕਿਹੜੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ?,change_location,punjabi
+ਬਨਸਪਤੀ ਘਟਣ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦਿਖਾਓ।,change_location,punjabi
+ਜਿੱਥੇ ਸੜਕਾਂ ਦਾ ਵਿਸਥਾਰ ਹੋਇਆ ਹੈ ਉਹ ਖੇਤਰ ਲੱਭੋ।,change_location,punjabi
+How many separate regions show changes?,change_count,english
+Count the newly visible buildings.,change_count,english
+How many areas show vegetation loss?,change_count,english
+Count the regions affected by road expansion.,change_count,english
+कितने अलग-अलग क्षेत्रों में बदलाव दिख रहा है?,change_count,hindi
+नई दिखाई देने वाली इमारतों को गिनिए।,change_count,hindi
+वनस्पति कम होने वाले क्षेत्रों की संख्या बताइए।,change_count,hindi
+ਕਿੰਨੇ ਵੱਖਰੇ ਖੇਤਰਾਂ ਵਿੱਚ ਬਦਲਾਅ ਦਿਖ ਰਿਹਾ ਹੈ?,change_count,punjabi
+ਨਵੀਆਂ ਦਿਖ ਰਹੀਆਂ ਇਮਾਰਤਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ।,change_count,punjabi
+ਬਨਸਪਤੀ ਘਟਣ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।,change_count,punjabi
+Compare the vegetation cover in both images.,change_comparison,english
+Which image shows more construction activity?,change_comparison,english
+Compare the changes in road networks.,change_comparison,english
+Explain the differences between the two images.,change_comparison,english
+दोनों तस्वीरों में वनस्पति आवरण की तुलना करें।,change_comparison,hindi
+किस तस्वीर में निर्माण गतिविधि अधिक है?,change_comparison,hindi
+दोनों तस्वीरों में सड़क नेटवर्क के बदलाव की तुलना करें।,change_comparison,hindi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਬਨਸਪਤੀ ਦੇ ਢੱਕਣ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+ਕਿਹੜੀ ਤਸਵੀਰ ਵਿੱਚ ਨਿਰਮਾਣ ਦੀ ਗਤੀਵਿਧੀ ਵਧੇਰੇ ਹੈ?,change_comparison,punjabi
+ਦੋਵਾਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਸੜਕਾਂ ਦੇ ਜਾਲ ਵਿੱਚ ਆਏ ਬਦਲਾਅ ਦੀ ਤੁਲਨਾ ਕਰੋ।,change_comparison,punjabi
+Analyze both satellite images and summarize the changes.,general_change,english
+Describe the main changes visible in this area.,general_change,english
+Give an overview of the satellite image comparison.,general_change,english
+Explain the detected changes in simple language.,general_change,english
+दोनों सैटेलाइट तस्वीरों का विश्लेषण करके बदलाव बताइए।,general_change,hindi
+इस क्षेत्र में दिखाई देने वाले मुख्य बदलाव समझाइए।,general_change,hindi
+सैटेलाइट तस्वीरों की तुलना का सार दीजिए।,general_change,hindi
+ਦੋਵਾਂ ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਕੇ ਬਦਲਾਅ ਦੱਸੋ।,general_change,punjabi
+ਇਸ ਖੇਤਰ ਵਿੱਚ ਦਿਖ ਰਹੇ ਮੁੱਖ ਬਦਲਾਅ ਸਮਝਾਓ।,general_change,punjabi
+ਸੈਟੇਲਾਈਟ ਤਸਵੀਰਾਂ ਦੀ ਤੁਲਨਾ ਦਾ ਸਾਰ ਦਿਓ।,general_change,punjabi
+"Summarize the changes in buildings, roads and vegetation",general_change,english
+"???????, ?????? ?? ??????? ??? ??? ??????? ?? ??? ????",general_change,hindi
+"???????, ????? ??? ?????? ???? ????? ???????? ?? ??? ????",general_change,punjabi
